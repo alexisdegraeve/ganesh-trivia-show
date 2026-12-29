@@ -1,0 +1,101 @@
+﻿<figure class="avatar" [class.is-celebrating]="isCelebrating()" [class.is-thinking]="isThinking()" [class.is-warning]="isWarning()" [class.is-eliminated]="isEliminated()" [class.is-winner]="isWinner()" [style.width.px]="size()" [style.height.px]="size()">
+  <svg class="avatar-svg" viewBox="0 0 120 120" role="img" [attr.aria-label]="label()">
+    <title>{{ label() }}</title>
+    <defs>
+      <radialGradient [attr.id]="'face-' + color()" cx="40%" cy="35%" r="70%">
+        <stop offset="0%" [attr.stop-color]="palette().light" />
+        <stop offset="100%" [attr.stop-color]="palette().main" />
+      </radialGradient>
+    </defs>
+
+    <!-- glow for winner -->
+    @if (isWinner()) {
+      <circle cx="60" cy="60" r="56" class="winner-glow" [attr.fill]="palette().light" />
+    }
+
+    <!-- ears -->
+    <ellipse cx="22" cy="58" rx="18" ry="24" [attr.fill]="palette().main" />
+    <ellipse cx="22" cy="58" rx="12" ry="17" [attr.fill]="palette().light" />
+    <ellipse cx="98" cy="58" rx="18" ry="24" [attr.fill]="palette().main" />
+    <ellipse cx="98" cy="58" rx="12" ry="17" [attr.fill]="palette().light" />
+
+    <!-- face -->
+    <circle cx="60" cy="58" r="34" [attr.fill]="'url(#face-' + color() + ')'" />
+    <circle cx="60" cy="58" r="34" fill="none" [attr.stroke]="palette().dark" stroke-width="2" opacity="0.35" />
+
+    <!-- crown -->
+    <path d="M42 30 L50 16 L60 26 L70 16 L78 30 Z" [attr.fill]="palette().dark" />
+    <circle cx="60" cy="18" r="4" fill="#F6C453" />
+    <circle cx="50" cy="22" r="2.5" fill="#F6C453" opacity="0.8" />
+    <circle cx="70" cy="22" r="2.5" fill="#F6C453" opacity="0.8" />
+
+    <!-- tilak -->
+    <path d="M60 38 L56 48 L64 48 Z" fill="#F6C453" />
+    <line x1="60" y1="48" x2="60" y2="54" stroke="#D97706" stroke-width="1.5" stroke-linecap="round" />
+
+    <!-- eyebrows -->
+    @if (isWarning()) {
+      <path d="M46 48 L54 52" stroke="#5A3A2A" stroke-width="2" stroke-linecap="round" />
+      <path d="M74 48 L66 52" stroke="#5A3A2A" stroke-width="2" stroke-linecap="round" />
+    } @else {
+      <path d="M46 50 Q50 46 54 49" stroke="#5A3A2A" stroke-width="1.8" stroke-linecap="round" fill="none" />
+      <path d="M74 50 Q70 46 66 49" stroke="#5A3A2A" stroke-width="1.8" stroke-linecap="round" fill="none" />
+    }
+
+    <!-- eyes -->
+    @if (isEliminated()) {
+      <path d="M47 57 L53 63 M53 57 L47 63" stroke="#5A3A2A" stroke-width="1.8" stroke-linecap="round" />
+      <path d="M67 57 L73 63 M73 57 L67 63" stroke="#5A3A2A" stroke-width="1.8" stroke-linecap="round" />
+    } @else {
+      <ellipse cx="50" cy="60" rx="4" ry="4.5" fill="#2B2A28" />
+      <ellipse cx="70" cy="60" rx="4" ry="4.5" fill="#2B2A28" />
+      <circle cx="51.5" cy="58.5" r="1.5" fill="#fff" />
+      <circle cx="71.5" cy="58.5" r="1.5" fill="#fff" />
+      @if (isThinking()) {
+        <circle cx="51" cy="58" r="0.8" fill="#fff" />
+        <circle cx="71" cy="58" r="0.8" fill="#fff" />
+      }
+    }
+
+    <!-- trunk -->
+    <path d="M60 64 C58 72 54 78 56 86 C58 92 66 94 70 90 C74 86 72 80 68 78"
+      fill="none" [attr.stroke]="palette().dark" stroke-width="4" stroke-linecap="round" />
+    <path d="M60 64 C58 72 54 78 56 86 C58 92 66 94 70 90 C74 86 72 80 68 78"
+      fill="none" [attr.stroke]="palette().light" stroke-width="2" stroke-linecap="round" />
+
+    <!-- mouth -->
+    @if (isCelebrating()) {
+      <path d="M52 72 Q60 80 68 72" fill="#fff" stroke="#5A3A2A" stroke-width="1.5" />
+    } @else if (isWarning() || isEliminated()) {
+      <path d="M54 76 Q60 72 66 76" fill="none" stroke="#5A3A2A" stroke-width="1.5" stroke-linecap="round" />
+    } @else {
+      <path d="M54 74 Q60 78 66 74" fill="none" stroke="#5A3A2A" stroke-width="1.5" stroke-linecap="round" />
+    }
+
+    <!-- tusks -->
+    <path d="M52 68 Q48 74 50 78" fill="none" stroke="#F5ECD7" stroke-width="2.5" stroke-linecap="round" />
+    <path d="M68 68 Q72 74 70 78" fill="none" stroke="#F5ECD7" stroke-width="2.5" stroke-linecap="round" />
+
+    <!-- thinking bubbles -->
+    @if (isThinking()) {
+      <circle cx="92" cy="28" r="3" [attr.fill]="palette().light" [attr.stroke]="palette().main" stroke-width="1" class="bubble b1" />
+      <circle cx="100" cy="20" r="4.5" [attr.fill]="palette().light" [attr.stroke]="palette().main" stroke-width="1" class="bubble b2" />
+      <circle cx="110" cy="10" r="6" [attr.fill]="palette().light" [attr.stroke]="palette().main" stroke-width="1" class="bubble b3" />
+    }
+
+    <!-- warning sweat -->
+    @if (isWarning()) {
+      <path d="M88 52 C88 48 92 44 92 44 C92 44 96 48 96 52 A4 4 0 1 1 88 52 Z" fill="#7DD3FC" class="sweat" />
+    }
+
+    <!-- celebration sparkles -->
+    @if (isCelebrating()) {
+      <g class="sparkles" fill="#F6C453">
+        <path d="M14 18 L16 12 L18 18 L24 20 L18 22 L16 28 L14 22 L8 20 Z" />
+        <path d="M100 16 L102 11 L104 16 L109 18 L104 20 L102 25 L100 20 L95 18 Z" transform="scale(0.8) translate(28 5)" />
+        <circle cx="104" cy="90" r="3" />
+        <circle cx="16" cy="92" r="2.5" />
+      </g>
+    }
+  </svg>
+</figure>

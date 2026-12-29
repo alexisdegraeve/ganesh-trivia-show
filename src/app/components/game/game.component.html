@@ -1,0 +1,124 @@
+﻿<main class="game-page">
+  <header class="topbar">
+    <div class="brand" (click)="goHome()" (keydown.enter)="goHome()" (keydown.space)="goHome()" tabindex="0" role="button" aria-label="Retour à l'accueil">
+      <span class="brand-icon">🐘</span>
+      <span class="brand-name">Les 12 Coups <span class="brand-accent">de Ganesh</span></span>
+    </div>
+    <div class="topbar-right">
+      <span class="phase-badge">{{ phaseLabel() }}</span>
+    </div>
+  </header>
+
+  <section class="status-bar" aria-live="polite">
+    <p class="status-message">{{ message() }}</p>
+  </section>
+
+  <section class="players-row" aria-label="Joueurs">
+    @for (p of players(); track p.id) {
+      <app-player-card
+        [player]="p"
+        [active]="p.id === activePlayerId() && (isRound1() || isRound2())"
+        [isWinner]="p.status === 'WINNER'"
+        [compact]="players().length > 3"
+        [showContribution]="isFinalPlay() || isGameOver()" />
+    }
+  </section>
+
+  <section class="stage">
+    @if (showQuestionPanel()) {
+      <app-question-panel
+        [mode]="activeRoundMode()"
+        [round1Question]="engine.currentRound1()"
+        [round2Question]="engine.currentRound2()"
+        [activePlayerName]="engine.activePlayer()?.name ?? ''"
+        [isHumanTurn]="engine.isHumanTurn()"
+        [locked]="engine.inputLocked()"
+        [feedback]="feedback()"
+        [revealMasked]="engine.revealMasked()"
+        [lastAnswerCorrect]="engine.lastAnswerCorrect()"
+        (chooseRound1)="engine.answerRound1($event)"
+        (chooseRound2)="engine.answerRound2($event)" />
+    }
+
+    @if (isDuel() && duel(); as d) {
+      <app-duel-panel
+        [duel]="d"
+        [players]="players()"
+        [question]="engine.currentDuelQuestion()"
+        [isHumanChallenger]="d.challengerId === 'human' && d.opponentId === null"
+        [isHumanOpponent]="d.opponentId === 'human'"
+        [locked]="engine.inputLocked()"
+        [feedback]="feedback()"
+        [lastAnswerCorrect]="engine.lastAnswerCorrect()"
+        (pickOpponent)="engine.chooseDuelOpponent($event)"
+        (answer)="engine.answerDuel($event)" />
+    }
+
+    @if (showFinal()) {
+      <app-final-round
+        [phase]="isCoinFlip() ? 'ROUND3_COINFLIP' : 'ROUND3_PLAY'"
+        [coinSide]="engine.coinSide()"
+        [coinFlipping]="engine.coinFlipping()"
+        [ladder]="engine.ladder()"
+        [sharedCorrect]="engine.sharedCorrect()"
+        [targetCorrect]="engine.targetCorrect()"
+        [timers]="engine.timers()"
+        [activeFinalistId]="engine.activeFinalistId()"
+        [finalists]="engine.remainingPlayers()"
+        [question]="engine.currentFinalQuestion()"
+        [isHumanTurn]="engine.isHumanTurn()"
+        [locked]="engine.inputLocked()"
+        [feedback]="feedback()"
+        [lastAnswerCorrect]="engine.lastAnswerCorrect()"
+        [humanId]="'human'"
+        [minContribution]="engine.finalMinContribution"
+        (flipCoin)="engine.flipCoin()"
+        (startFinal)="engine.startFinalRound()"
+        (answerFinal)="engine.answerFinal($event)" />
+    }
+
+    @if (isGameOver()) {
+      <section class="game-over">
+        <div class="game-over-card" [class.win]="humanWon()" [class.lose]="!humanWon()">
+          <div class="game-over-avatar">
+            <app-ganesh-avatar
+              [mood]="humanWon() ? 'winner' : 'warning'"
+              [color]="humanWon() ? 'saffron' : 'teal'"
+              [label]="humanWon() ? 'Ganesh heureux' : 'Ganesh encourageant'"
+              [size]="120" />
+          </div>
+          <p class="game-over-eyebrow">Fin de partie</p>
+          @if (humanWon()) {
+            <h2 class="game-over-title">Victoire !</h2>
+            <p class="game-over-text">Ganesh sourit à votre sagesse ! Vous avez remporté la finale.</p>
+          } @else {
+            <h2 class="game-over-title">Belle partie !</h2>
+            <p class="game-over-text">
+              @if (engine.loserReason()) {
+                {{ engine.loserReason() }}
+              } @else {
+                Temps écoulé… La sagesse reviendra !
+              }
+              @if (winner(); as w) {
+                <span> {{ w.name }} remporte cette partie.</span>
+              }
+            </p>
+          }
+
+          @if (topTier() > 0 && engine.sharedCorrect() >= engine.targetCorrect()) {
+            <p class="prize">Palier atteint : <strong>{{ topTier().toLocaleString('fr-FR') }} €</strong></p>
+          }
+
+          <div class="game-over-actions">
+            <button type="button" class="primary-btn" (click)="replay()">Rejouer</button>
+            <button type="button" class="secondary-btn" (click)="goHome()">Accueil</button>
+          </div>
+        </div>
+      </section>
+    }
+  </section>
+
+  <footer class="game-footer">
+    <p>Hommage non officiel au format TV — aucune affiliation à TF1.</p>
+  </footer>
+</main>

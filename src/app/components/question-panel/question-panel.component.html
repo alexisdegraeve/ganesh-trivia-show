@@ -1,0 +1,78 @@
+﻿<section class="question-panel">
+  <header class="panel-header">
+    <p class="round-label">{{ title() }}</p>
+    <p class="turn-label">
+      @if (isHumanTurn()) {
+        <span class="turn-you">À vous de jouer !</span>
+      } @else {
+        <span>{{ activePlayerName() }} réfléchit...</span>
+      }
+    </p>
+  </header>
+
+  <p class="instruction">{{ instruction() }}</p>
+
+  <div class="question-card">
+    @if (category()) {
+      <p class="category">{{ category() }}</p>
+    }
+    <h2 class="prompt">{{ prompt() }}</h2>
+  </div>
+
+  @if (mode() === 'ROUND1' && round1Question(); as q) {
+    <div class="answers answers-two">
+      <button
+        type="button"
+        class="answer-btn answer-visible"
+        [class.correct]="lastAnswerCorrect() !== null && q.correctAnswer === 'visible'"
+        [class.wrong]="lastAnswerCorrect() === false && q.correctAnswer !== 'visible'"
+        [disabled]="!canAnswer()"
+        (click)="onRound1('visible')">
+        <span class="answer-tag">Réponse visible</span>
+        <span class="answer-text">{{ q.visibleAnswer }}</span>
+      </button>
+
+      <button
+        type="button"
+        class="answer-btn answer-masked"
+        [class.revealed]="revealMasked()"
+        [class.correct]="lastAnswerCorrect() !== null && q.correctAnswer === 'masked'"
+        [class.wrong]="lastAnswerCorrect() === false && q.correctAnswer !== 'masked'"
+        [disabled]="!canAnswer()"
+        (click)="onRound1('masked')">
+        <span class="answer-tag">Réponse masquée</span>
+        <span class="answer-text">
+          @if (revealMasked()) {
+            {{ q.maskedAnswer }}
+          } @else {
+            <span class="mystery">?</span>
+            <span class="mystery-hint">Oser la réponse masquée ?</span>
+          }
+        </span>
+      </button>
+    </div>
+  }
+
+  @if (mode() === 'ROUND2' && round2Question(); as q2) {
+    <div class="answers answers-grid">
+      @for (choice of q2.choices; track $index) {
+        <button
+          type="button"
+          class="answer-btn answer-choice"
+          [class.correct]="lastAnswerCorrect() !== null && q2.correctIndex === $index"
+          [class.dimmed]="lastAnswerCorrect() !== null && q2.correctIndex !== $index"
+          [disabled]="!canAnswer()"
+          (click)="onRound2($index)">
+          <span class="choice-letter">{{ round2Letter($index) }}</span>
+          <span class="answer-text">{{ choice }}</span>
+        </button>
+      }
+    </div>
+  }
+
+  @if (feedback(); as fb) {
+    <div class="feedback" [class]="'feedback ' + fb.kind" aria-live="polite">
+      <p>{{ fb.message }}</p>
+    </div>
+  }
+</section>

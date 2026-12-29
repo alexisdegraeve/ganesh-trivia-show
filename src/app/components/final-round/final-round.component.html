@@ -1,0 +1,118 @@
+﻿<section class="final-panel">
+  <header class="final-header">
+    <p class="eyebrow">La finale</p>
+    <h2 class="title">Le face-à-face</h2>
+    <p class="subtitle">Deux joueurs, deux chronos, une cagnotte à débloquer ensemble.</p>
+  </header>
+
+  @if (phase() === 'ROUND3_COINFLIP') {
+    <div class="coin-phase">
+      <p class="coin-intro">Pile ou face pour la cagnotte !</p>
+
+      <div class="coin-scene">
+        <div class="coin" [class.flipping]="coinFlipping()" [class.show-face]="coinSide() === 'FACE'" [class.show-pile]="coinSide() === 'PILE'">
+          <div class="coin-face coin-face-front">
+            <span class="coin-label">FACE</span>
+            <span class="coin-value">30 000 €</span>
+          </div>
+          <div class="coin-face coin-face-back">
+            <span class="coin-label">PILE</span>
+            <span class="coin-value">10 000 €</span>
+          </div>
+        </div>
+      </div>
+
+      @if (coinSide(); as side) {
+        <p class="coin-result" aria-live="polite">{{ coinResultText() }}</p>
+        <div class="ladder-preview">
+          @for (tier of ladder(); track $index) {
+            <span class="ladder-chip">{{ tier.toLocaleString('fr-FR') }} €</span>
+          }
+        </div>
+      }
+
+      <div class="coin-actions">
+        @if (!coinSide()) {
+          <button type="button" class="primary-btn" (click)="onFlip()" [disabled]="coinFlipping()">
+            {{ coinFlipping() ? 'La pièce tourne...' : 'Lancer la pièce' }}
+          </button>
+        } @else {
+          <button type="button" class="primary-btn" (click)="onStart()">
+            Lancer la finale
+          </button>
+        }
+      </div>
+    </div>
+  }
+
+  @if (phase() === 'ROUND3_PLAY') {
+    <div class="play-phase">
+      <div class="ladder-row" aria-label="Paliers">
+        @for (tier of ladder(); track $index) {
+          <div class="ladder-step" [class.reached]="tierReached($index)" [class.current]="currentTierIndex() === $index">
+            <span class="ladder-step-label">Palier {{ $index + 1 }}</span>
+            <span class="ladder-step-value">{{ tier.toLocaleString('fr-FR') }} €</span>
+          </div>
+        }
+      </div>
+
+      <div class="score-strip">
+        <span class="score-pill">Bonnes réponses : <strong>{{ sharedCorrect() }} / {{ targetCorrect() }}</strong></span>
+        <span class="score-pill muted">Chaque joueur doit contribuer au moins {{ minContribution() }} bonnes réponses.</span>
+      </div>
+
+      <div class="timers-grid">
+        @for (p of finalists(); track p.id) {
+          <div class="finalist-panel" [class.active]="isActive(p.id)" [class.human]="p.kind === 'human'">
+            <div class="finalist-head">
+              <app-ganesh-avatar [mood]="isActive(p.id) ? 'thinking' : 'idle'" [color]="p.avatarColor" [label]="p.name" [size]="64" />
+              <div class="finalist-meta">
+                <p class="finalist-name">{{ p.name }} @if (p.kind === 'human') { <span class="you-inline">(Vous)</span> }</p>
+                <p class="finalist-contrib">Contribution : {{ contribution(p) }} bonne(s)</p>
+              </div>
+            </div>
+            <app-timer-bar [value]="timerFor(p.id)" [max]="60" [label]="isActive(p.id) ? 'Chrono en cours' : 'Chrono en pause'" [active]="isActive(p.id)" />
+          </div>
+        }
+      </div>
+
+      <div class="question-card">
+        @if (question(); as q) {
+          <div class="question-top">
+            <p class="category">{{ q.category }}</p>
+            <p class="turn-indicator" aria-live="polite">
+              @if (isHumanTurn()) {
+                <span class="turn-you">À vous de répondre !</span>
+              } @else {
+                <span>Au tour de l'adversaire...</span>
+              }
+            </p>
+          </div>
+          <h3 class="prompt">{{ q.prompt }}</h3>
+          <div class="answers">
+            @for (choice of q.choices; track $index) {
+              <button
+                type="button"
+                class="answer-btn"
+                [class.correct]="lastAnswerCorrect() !== null && q.correctIndex === $index"
+                [class.dimmed]="lastAnswerCorrect() !== null && q.correctIndex !== $index"
+                [disabled]="!isHumanTurn() || locked()"
+                (click)="onAnswer($index)">
+                <span class="choice-letter">{{ letter($index) }}</span>
+                <span class="answer-text">{{ choice }}</span>
+              </button>
+            }
+          </div>
+        } @else {
+          <p class="loading-q">Chargement de la question...</p>
+        }
+      </div>
+    </div>
+  }
+
+  @if (feedback(); as fb) {
+    <div class="feedback" [class]="'feedback ' + fb.kind" aria-live="polite">
+      <p>{{ fb.message }}</p>
+    </div>
+  }
+</section>

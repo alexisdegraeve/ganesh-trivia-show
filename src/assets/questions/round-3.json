@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "r3-001",
+    "prompt": "Quelle est la capitale de la Croatie ?",
+    "choices": [
+      "Split",
+      "Zagreb",
+      "Dubrovnik",
+      "Ljubljana"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Zagreb est la capitale de la Croatie."
+  },
+  {
+    "id": "r3-002",
+    "prompt": "Quel est le symbole chimique de l'argent ?",
+    "choices": [
+      "Ar",
+      "Ag",
+      "Au",
+      "Si"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "Le symbole chimique de l'argent est Ag."
+  },
+  {
+    "id": "r3-003",
+    "prompt": "Qui a peint le plafond de la chapelle Sixtine ?",
+    "choices": [
+      "Léonard de Vinci",
+      "Raphaël",
+      "Michel-Ange",
+      "Donatello"
+    ],
+    "correctIndex": 2,
+    "category": "Art",
+    "explanation": "Michel-Ange a peint le plafond de la chapelle Sixtine."
+  },
+  {
+    "id": "r3-004",
+    "prompt": "Quel pays a pour capitale Copenhague ?",
+    "choices": [
+      "La Suède",
+      "La Norvège",
+      "Le Danemark",
+      "La Finlande"
+    ],
+    "correctIndex": 2,
+    "category": "Géographie",
+    "explanation": "Copenhague est la capitale du Danemark."
+  },
+  {
+    "id": "r3-005",
+    "prompt": "Combien de minutes y a-t-il dans une journée ?",
+    "choices": [
+      "1 200",
+      "1 440",
+      "1 600",
+      "1 000"
+    ],
+    "correctIndex": 1,
+    "category": "Mathématiques",
+    "explanation": "Une journée compte 24 heures, soit 1 440 minutes."
+  },
+  {
+    "id": "r3-006",
+    "prompt": "Quel est le plus grand désert d'Asie ?",
+    "choices": [
+      "Le désert de Gobi",
+      "Le désert d'Arabie",
+      "Le désert du Thar",
+      "Le désert de Karakoum"
+    ],
+    "correctIndex": 0,
+    "category": "Géographie",
+    "explanation": "Le désert de Gobi est le plus grand désert d'Asie."
+  },
+  {
+    "id": "r3-007",
+    "prompt": "Qui a écrit « Germinal » ?",
+    "choices": [
+      "Victor Hugo",
+      "Émile Zola",
+      "Guy de Maupassant",
+      "Honoré de Balzac"
+    ],
+    "correctIndex": 1,
+    "category": "Littérature",
+    "explanation": "Germinal est un roman d'Émile Zola."
+  },
+  {
+    "id": "r3-008",
+    "prompt": "Quelle est la capitale de la Belgique ?",
+    "choices": [
+      "Anvers",
+      "Bruges",
+      "Bruxelles",
+      "Gand"
+    ],
+    "correctIndex": 2,
+    "category": "Géographie",
+    "explanation": "Bruxelles est la capitale de la Belgique."
+  },
+  {
+    "id": "r3-009",
+    "prompt": "Quel est l'animal national de la Chine ?",
+    "choices": [
+      "Le dragon",
+      "Le panda géant",
+      "Le tigre",
+      "La grue"
+    ],
+    "correctIndex": 1,
+    "category": "Nature",
+    "explanation": "Le panda géant est un symbole national de la Chine."
+  },
+  {
+    "id": "r3-010",
+    "prompt": "Quel est le nom du premier satellite artificiel envoyé dans l'espace ?",
+    "choices": [
+      "Apollo",
+      "Spoutnik",
+      "Voyager",
+      "Hubble"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "Spoutnik 1 a été lancé en 1957."
+  },
+  {
+    "id": "r3-011",
+    "prompt": "Quelle est la capitale de la Slovénie ?",
+    "choices": [
+      "Ljubljana",
+      "Zagreb",
+      "Bratislava",
+      "Sarajevo"
+    ],
+    "correctIndex": 0,
+    "category": "Géographie",
+    "explanation": "Ljubljana est la capitale de la Slovénie."
+  },
+  {
+    "id": "r3-012",
+    "prompt": "Quel est le sport de prédilection de Rafael Nadal ?",
+    "choices": [
+      "Le football",
+      "Le tennis",
+      "Le golf",
+      "Le cyclisme"
+    ],
+    "correctIndex": 1,
+    "category": "Sport",
+    "explanation": "Rafael Nadal est un champion de tennis."
+  },
+  {
+    "id": "r3-013",
+    "prompt": "Qui est l'auteur des « Fables » les plus célèbres de la littérature française ?",
+    "choices": [
+      "Molière",
+      "Jean de La Fontaine",
+      "Charles Perrault",
+      "Voltaire"
+    ],
+    "correctIndex": 1,
+    "category": "Littérature",
+    "explanation": "Jean de La Fontaine est l'auteur des célèbres Fables."
+  },
+  {
+    "id": "r3-014",
+    "prompt": "Quelle est la capitale de l'Autriche ?",
+    "choices": [
+      "Salzbourg",
+      "Innsbruck",
+      "Vienne",
+      "Graz"
+    ],
+    "correctIndex": 2,
+    "category": "Géographie",
+    "explanation": "Vienne est la capitale de l'Autriche."
+  },
+  {
+    "id": "r3-015",
+    "prompt": "Quel est l'élément chimique dont le symbole est C ?",
+    "choices": [
+      "Le calcium",
+      "Le chlore",
+      "Le carbone",
+      "Le cuivre"
+    ],
+    "correctIndex": 2,
+    "category": "Sciences",
+    "explanation": "Le symbole C correspond au carbone."
+  },
+  {
+    "id": "r3-016",
+    "prompt": "Dans quel pays se trouve la ville de Kyoto ?",
+    "choices": [
+      "La Chine",
+      "La Corée du Sud",
+      "Le Japon",
+      "La Thaïlande"
+    ],
+    "correctIndex": 2,
+    "category": "Géographie",
+    "explanation": "Kyoto est une ville du Japon."
+  },
+  {
+    "id": "r3-017",
+    "prompt": "Qui a réalisé le film « E.T. l'extra-terrestre » ?",
+    "choices": [
+      "George Lucas",
+      "Steven Spielberg",
+      "James Cameron",
+      "Ridley Scott"
+    ],
+    "correctIndex": 1,
+    "category": "Culture",
+    "explanation": "E.T. a été réalisé par Steven Spielberg."
+  },
+  {
+    "id": "r3-018",
+    "prompt": "Quel est le nombre de côtés d'un triangle ?",
+    "choices": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctIndex": 1,
+    "category": "Mathématiques",
+    "explanation": "Un triangle possède trois côtés."
+  },
+  {
+    "id": "r3-019",
+    "prompt": "Quelle est la capitale de la Bulgarie ?",
+    "choices": [
+      "Sofia",
+      "Bucarest",
+      "Belgrade",
+      "Skopje"
+    ],
+    "correctIndex": 0,
+    "category": "Géographie",
+    "explanation": "Sofia est la capitale de la Bulgarie."
+  },
+  {
+    "id": "r3-020",
+    "prompt": "Quel est le plus grand poisson du monde ?",
+    "choices": [
+      "Le grand requin blanc",
+      "Le requin-baleine",
+      "L'espadon",
+      "Le thon rouge"
+    ],
+    "correctIndex": 1,
+    "category": "Nature",
+    "explanation": "Le requin-baleine est le plus grand poisson du monde."
+  },
+  {
+    "id": "r3-021",
+    "prompt": "Qui a inventé la pasteurisation ?",
+    "choices": [
+      "Marie Curie",
+      "Louis Pasteur",
+      "Alexander Fleming",
+      "Antoine Lavoisier"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "Louis Pasteur a mis au point la pasteurisation."
+  },
+  {
+    "id": "r3-022",
+    "prompt": "Quelle est la capitale de la Roumanie ?",
+    "choices": [
+      "Sofia",
+      "Budapest",
+      "Bucarest",
+      "Chisinau"
+    ],
+    "correctIndex": 2,
+    "category": "Géographie",
+    "explanation": "Bucarest est la capitale de la Roumanie."
+  },
+  {
+    "id": "r3-023",
+    "prompt": "Quel instrument à vent est souvent fait en cuivre et possède une coulisse ?",
+    "choices": [
+      "La trompette",
+      "Le trombone",
+      "Le cor",
+      "Le tuba"
+    ],
+    "correctIndex": 1,
+    "category": "Musique",
+    "explanation": "Le trombone utilise une coulisse pour changer les notes."
+  },
+  {
+    "id": "r3-024",
+    "prompt": "Qui a écrit « Notre-Dame de Paris » ?",
+    "choices": [
+      "Victor Hugo",
+      "Émile Zola",
+      "Alexandre Dumas",
+      "Gustave Flaubert"
+    ],
+    "correctIndex": 0,
+    "category": "Littérature",
+    "explanation": "Notre-Dame de Paris est un roman de Victor Hugo."
+  },
+  {
+    "id": "r3-025",
+    "prompt": "Quelle est la capitale de l'Estonie ?",
+    "choices": [
+      "Riga",
+      "Vilnius",
+      "Tallinn",
+      "Helsinki"
+    ],
+    "correctIndex": 2,
+    "category": "Géographie",
+    "explanation": "Tallinn est la capitale de l'Estonie."
+  },
+  {
+    "id": "r3-026",
+    "prompt": "Quel est le symbole chimique du calcium ?",
+    "choices": [
+      "Ca",
+      "Cl",
+      "C",
+      "Ce"
+    ],
+    "correctIndex": 0,
+    "category": "Sciences",
+    "explanation": "Le symbole chimique du calcium est Ca."
+  },
+  {
+    "id": "r3-027",
+    "prompt": "Quelle est la monnaie de la Pologne ?",
+    "choices": [
+      "L'euro",
+      "Le zloty",
+      "La couronne",
+      "Le forint"
+    ],
+    "correctIndex": 1,
+    "category": "Culture",
+    "explanation": "La monnaie de la Pologne est le zloty."
+  },
+  {
+    "id": "r3-028",
+    "prompt": "Quelle est la capitale de la Lettonie ?",
+    "choices": [
+      "Vilnius",
+      "Tallinn",
+      "Riga",
+      "Varsovie"
+    ],
+    "correctIndex": 2,
+    "category": "Géographie",
+    "explanation": "Riga est la capitale de la Lettonie."
+  },
+  {
+    "id": "r3-029",
+    "prompt": "Quel animal est le plus grand primate ?",
+    "choices": [
+      "L'orang-outan",
+      "Le gorille",
+      "Le chimpanzé",
+      "Le babouin"
+    ],
+    "correctIndex": 1,
+    "category": "Nature",
+    "explanation": "Le gorille est le plus grand des primates."
+  },
+  {
+    "id": "r3-030",
+    "prompt": "Qui a peint « Les Demoiselles d'Avignon » ?",
+    "choices": [
+      "Henri Matisse",
+      "Pablo Picasso",
+      "Georges Braque",
+      "Salvador Dalí"
+    ],
+    "correctIndex": 1,
+    "category": "Art",
+    "explanation": "Les Demoiselles d'Avignon ont été peintes par Pablo Picasso."
+  },
+  {
+    "id": "r3-031",
+    "prompt": "Quelle est la capitale de la Lituanie ?",
+    "choices": [
+      "Riga",
+      "Tallinn",
+      "Vilnius",
+      "Minsk"
+    ],
+    "correctIndex": 2,
+    "category": "Géographie",
+    "explanation": "Vilnius est la capitale de la Lituanie."
+  },
+  {
+    "id": "r3-032",
+    "prompt": "Quel est le nom du tableau de Léonard de Vinci représentant un homme aux proportions idéales ?",
+    "choices": [
+      "L'Homme de Vitruve",
+      "La Cène",
+      "La Joconde",
+      "Saint Jean-Baptiste"
+    ],
+    "correctIndex": 0,
+    "category": "Art",
+    "explanation": "L'Homme de Vitruve est un dessin de Léonard de Vinci."
+  },
+  {
+    "id": "r3-033",
+    "prompt": "Quelle planète est connue pour sa Grande Tache Rouge ?",
+    "choices": [
+      "Mars",
+      "Jupiter",
+      "Saturne",
+      "Vénus"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "Jupiter possède une Grande Tache Rouge, une gigantesque tempête."
+  },
+  {
+    "id": "r3-034",
+    "prompt": "Quelle est la capitale de la Slovaquie ?",
+    "choices": [
+      "Prague",
+      "Ljubljana",
+      "Bratislava",
+      "Zagreb"
+    ],
+    "correctIndex": 2,
+    "category": "Géographie",
+    "explanation": "Bratislava est la capitale de la Slovaquie."
+  },
+  {
+    "id": "r3-035",
+    "prompt": "Quel sport pratique un judoka ?",
+    "choices": [
+      "Le karaté",
+      "Le judo",
+      "Le taekwondo",
+      "L'aïkido"
+    ],
+    "correctIndex": 1,
+    "category": "Sport",
+    "explanation": "Un judoka pratique le judo."
+  },
+  {
+    "id": "r3-036",
+    "prompt": "Quelle est la capitale de l'Islande ?",
+    "choices": [
+      "Oslo",
+      "Reykjavik",
+      "Helsinki",
+      "Copenhague"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Reykjavik est la capitale de l'Islande."
+  },
+  {
+    "id": "r3-037",
+    "prompt": "Quel est le plus petit os du corps humain ?",
+    "choices": [
+      "L'étrier",
+      "Le radius",
+      "La rotule",
+      "Le cubitus"
+    ],
+    "correctIndex": 0,
+    "category": "Sciences",
+    "explanation": "L'étrier est un petit os situé dans l'oreille."
+  },
+  {
+    "id": "r3-038",
+    "prompt": "Qui a écrit « Le Tour du monde en quatre-vingts jours » ?",
+    "choices": [
+      "Victor Hugo",
+      "Jules Verne",
+      "H. G. Wells",
+      "Émile Zola"
+    ],
+    "correctIndex": 1,
+    "category": "Littérature",
+    "explanation": "Ce roman a été écrit par Jules Verne."
+  },
+  {
+    "id": "r3-039",
+    "prompt": "Quelle est la capitale du Luxembourg ?",
+    "choices": [
+      "Luxembourg",
+      "Bruxelles",
+      "Strasbourg",
+      "Berne"
+    ],
+    "correctIndex": 0,
+    "category": "Géographie",
+    "explanation": "La capitale du Luxembourg est Luxembourg."
+  },
+  {
+    "id": "r3-040",
+    "prompt": "Quel est le principal gaz à effet de serre produit par les activités humaines ?",
+    "choices": [
+      "L'oxygène",
+      "Le dioxyde de carbone",
+      "L'azote",
+      "L'hélium"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "Le dioxyde de carbone est le principal gaz à effet de serre émis par les activités humaines."
+  },
+  {
+    "id": "r3-041",
+    "prompt": "Quelle est la capitale de la Serbie ?",
+    "choices": [
+      "Sarajevo",
+      "Belgrade",
+      "Zagreb",
+      "Skopje"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Belgrade est la capitale de la Serbie."
+  },
+  {
+    "id": "r3-042",
+    "prompt": "Quel est le nom du célèbre horloger suisse connu pour ses montres de luxe ?",
+    "choices": [
+      "Swatch",
+      "Rolex",
+      "Casio",
+      "Timex"
+    ],
+    "correctIndex": 1,
+    "category": "Culture",
+    "explanation": "Rolex est une célèbre marque suisse de montres de luxe."
+  },
+  {
+    "id": "r3-043",
+    "prompt": "Quelle est la plus grande planète rocheuse du système solaire ?",
+    "choices": [
+      "Mars",
+      "Vénus",
+      "La Terre",
+      "Mercure"
+    ],
+    "correctIndex": 2,
+    "category": "Sciences",
+    "explanation": "La Terre est la plus grande planète tellurique."
+  },
+  {
+    "id": "r3-044",
+    "prompt": "Quel artiste a peint « Les Ménines » ?",
+    "choices": [
+      "Francisco de Goya",
+      "Diego Vélasquez",
+      "El Greco",
+      "Pablo Picasso"
+    ],
+    "correctIndex": 1,
+    "category": "Art",
+    "explanation": "Les Ménines ont été peintes par Diego Vélasquez."
+  },
+  {
+    "id": "r3-045",
+    "prompt": "Quelle est la capitale de la Bosnie-Herzégovine ?",
+    "choices": [
+      "Belgrade",
+      "Sarajevo",
+      "Zagreb",
+      "Podgorica"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Sarajevo est la capitale de la Bosnie-Herzégovine."
+  },
+  {
+    "id": "r3-046",
+    "prompt": "Quel est le nom du compagnon de Don Quichotte ?",
+    "choices": [
+      "Sancho Panza",
+      "Rocinante",
+      "Dulcinée",
+      "Figaro"
+    ],
+    "correctIndex": 0,
+    "category": "Littérature",
+    "explanation": "Sancho Panza est le fidèle écuyer de Don Quichotte."
+  },
+  {
+    "id": "r3-047",
+    "prompt": "Quel organe produit la bile ?",
+    "choices": [
+      "L'estomac",
+      "Le foie",
+      "Le pancréas",
+      "La vésicule biliaire"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "Le foie produit la bile."
+  },
+  {
+    "id": "r3-048",
+    "prompt": "Quelle est la capitale de l'Albanie ?",
+    "choices": [
+      "Tirana",
+      "Skopje",
+      "Pristina",
+      "Podgorica"
+    ],
+    "correctIndex": 0,
+    "category": "Géographie",
+    "explanation": "Tirana est la capitale de l'Albanie."
+  },
+  {
+    "id": "r3-049",
+    "prompt": "Quel est le nombre approximatif d'os chez un adulte ?",
+    "choices": [
+      "106",
+      "206",
+      "306",
+      "406"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "Un adulte possède généralement 206 os."
+  },
+  {
+    "id": "r3-050",
+    "prompt": "Qui a composé le « Boléro » ?",
+    "choices": [
+      "Claude Debussy",
+      "Maurice Ravel",
+      "Camille Saint-Saëns",
+      "Hector Berlioz"
+    ],
+    "correctIndex": 1,
+    "category": "Musique",
+    "explanation": "Le Boléro a été composé par Maurice Ravel."
+  },
+  {
+    "id": "r3-051",
+    "prompt": "Quelle est la capitale de Chypre ?",
+    "choices": [
+      "Limassol",
+      "Nicosie",
+      "Larnaca",
+      "Paphos"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Nicosie est la capitale de Chypre."
+  },
+  {
+    "id": "r3-052",
+    "prompt": "Quel est le nom du super-héros alter ego de Bruce Wayne ?",
+    "choices": [
+      "Superman",
+      "Batman",
+      "Spider-Man",
+      "Iron Man"
+    ],
+    "correctIndex": 1,
+    "category": "Culture",
+    "explanation": "Bruce Wayne est l'identité civile de Batman."
+  },
+  {
+    "id": "r3-053",
+    "prompt": "Quel est le point de congélation de l'eau à pression normale ?",
+    "choices": [
+      "0 °C",
+      "-10 °C",
+      "10 °C",
+      "100 °C"
+    ],
+    "correctIndex": 0,
+    "category": "Sciences",
+    "explanation": "L'eau gèle à 0 °C à pression atmosphérique normale."
+  },
+  {
+    "id": "r3-054",
+    "prompt": "Quelle est la capitale de Malte ?",
+    "choices": [
+      "Mdina",
+      "La Valette",
+      "Sliema",
+      "Rabat"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "La Valette est la capitale de Malte."
+  },
+  {
+    "id": "r3-055",
+    "prompt": "Quel écrivain russe a écrit « Guerre et Paix » ?",
+    "choices": [
+      "Fiodor Dostoïevski",
+      "Léon Tolstoï",
+      "Anton Tchekhov",
+      "Nicolas Gogol"
+    ],
+    "correctIndex": 1,
+    "category": "Littérature",
+    "explanation": "Guerre et Paix a été écrit par Léon Tolstoï."
+  },
+  {
+    "id": "r3-056",
+    "prompt": "Quelle est la capitale de la Géorgie (pays) ?",
+    "choices": [
+      "Bakou",
+      "Tbilissi",
+      "Erevan",
+      "Ankara"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Tbilissi est la capitale de la Géorgie."
+  },
+  {
+    "id": "r3-057",
+    "prompt": "Quel animal est connu pour changer de couleur ?",
+    "choices": [
+      "Le gecko",
+      "Le caméléon",
+      "L'iguane",
+      "La salamandre"
+    ],
+    "correctIndex": 1,
+    "category": "Nature",
+    "explanation": "Le caméléon est connu pour sa capacité à changer de couleur."
+  },
+  {
+    "id": "r3-058",
+    "prompt": "Quel est le symbole chimique du carbone ?",
+    "choices": [
+      "Ca",
+      "Co",
+      "C",
+      "Cr"
+    ],
+    "correctIndex": 2,
+    "category": "Sciences",
+    "explanation": "Le carbone a pour symbole C."
+  },
+  {
+    "id": "r3-059",
+    "prompt": "Quelle est la capitale de l'Arménie ?",
+    "choices": [
+      "Tbilissi",
+      "Bakou",
+      "Erevan",
+      "Ankara"
+    ],
+    "correctIndex": 2,
+    "category": "Géographie",
+    "explanation": "Erevan est la capitale de l'Arménie."
+  },
+  {
+    "id": "r3-060",
+    "prompt": "Quel est le sport le plus populaire au monde ?",
+    "choices": [
+      "Le basket-ball",
+      "Le cricket",
+      "Le football",
+      "Le tennis"
+    ],
+    "correctIndex": 2,
+    "category": "Sport",
+    "explanation": "Le football est généralement considéré comme le sport le plus populaire au monde."
+  },
+  {
+    "id": "r3-061",
+    "prompt": "Quelle est la capitale de l'Azerbaïdjan ?",
+    "choices": [
+      "Erevan",
+      "Bakou",
+      "Tbilissi",
+      "Achgabat"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Bakou est la capitale de l'Azerbaïdjan."
+  },
+  {
+    "id": "r3-062",
+    "prompt": "Quel peintre est l'auteur de « La Persistance de la mémoire » ?",
+    "choices": [
+      "Pablo Picasso",
+      "Salvador Dalí",
+      "René Magritte",
+      "Joan Miró"
+    ],
+    "correctIndex": 1,
+    "category": "Art",
+    "explanation": "La Persistance de la mémoire est une œuvre de Salvador Dalí."
+  },
+  {
+    "id": "r3-063",
+    "prompt": "Quelle est la capitale du Kazakhstan ?",
+    "choices": [
+      "Almaty",
+      "Astana",
+      "Bichkek",
+      "Tachkent"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Astana (aussi connue historiquement comme Noursoultan) est la capitale du Kazakhstan."
+  },
+  {
+    "id": "r3-064",
+    "prompt": "Combien de paires de chromosomes possède un être humain ?",
+    "choices": [
+      "22",
+      "23",
+      "24",
+      "46"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "Un être humain possède 23 paires de chromosomes."
+  },
+  {
+    "id": "r3-065",
+    "prompt": "Quel est le nom de la femme de William Shakespeare ?",
+    "choices": [
+      "Anne Hathaway",
+      "Mary Arden",
+      "Elizabeth Tudor",
+      "Jane Austen"
+    ],
+    "correctIndex": 0,
+    "category": "Littérature",
+    "explanation": "William Shakespeare a épousé Anne Hathaway."
+  },
+  {
+    "id": "r3-066",
+    "prompt": "Quelle est la capitale de l'Ouzbékistan ?",
+    "choices": [
+      "Bichkek",
+      "Douchanbé",
+      "Tachkent",
+      "Achgabat"
+    ],
+    "correctIndex": 2,
+    "category": "Géographie",
+    "explanation": "Tachkent est la capitale de l'Ouzbékistan."
+  },
+  {
+    "id": "r3-067",
+    "prompt": "Quel est le plus grand félidé des Amériques ?",
+    "choices": [
+      "Le puma",
+      "Le jaguar",
+      "L'ocelot",
+      "Le lynx"
+    ],
+    "correctIndex": 1,
+    "category": "Nature",
+    "explanation": "Le jaguar est le plus grand félin des Amériques."
+  },
+  {
+    "id": "r3-068",
+    "prompt": "Quel gaz est indispensable à la respiration humaine ?",
+    "choices": [
+      "L'hélium",
+      "L'oxygène",
+      "L'azote",
+      "L'hydrogène"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "L'oxygène est indispensable à la respiration humaine."
+  },
+  {
+    "id": "r3-069",
+    "prompt": "Quelle est la capitale de la Mongolie ?",
+    "choices": [
+      "Astana",
+      "Oulan-Bator",
+      "Bichkek",
+      "Vladivostok"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Oulan-Bator est la capitale de la Mongolie."
+  },
+  {
+    "id": "r3-070",
+    "prompt": "Qui a réalisé la saga « Star Wars » (créateur original) ?",
+    "choices": [
+      "Steven Spielberg",
+      "George Lucas",
+      "James Cameron",
+      "Peter Jackson"
+    ],
+    "correctIndex": 1,
+    "category": "Culture",
+    "explanation": "Star Wars a été créé par George Lucas."
+  },
+  {
+    "id": "r3-071",
+    "prompt": "Quelle est la capitale du Sri Lanka (administrative) ?",
+    "choices": [
+      "Colombo",
+      "Sri Jayawardenapura Kotte",
+      "Kandy",
+      "Galle"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Sri Jayawardenapura Kotte est la capitale administrative du Sri Lanka."
+  },
+  {
+    "id": "r3-072",
+    "prompt": "Quel est le plus grand lac d'Amérique du Nord ?",
+    "choices": [
+      "Le lac Michigan",
+      "Le lac Supérieur",
+      "Le lac Huron",
+      "Le Grand Lac de l'Ours"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Le lac Supérieur est le plus grand lac d'Amérique du Nord."
+  },
+  {
+    "id": "r3-073",
+    "prompt": "Quel est l'organe de l'audition chez l'humain ?",
+    "choices": [
+      "L'œil",
+      "L'oreille",
+      "Le nez",
+      "La langue"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "L'oreille est l'organe de l'audition."
+  },
+  {
+    "id": "r3-074",
+    "prompt": "Quelle est la capitale de Cuba ?",
+    "choices": [
+      "Santiago de Cuba",
+      "La Havane",
+      "Trinidad",
+      "Cienfuegos"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "La Havane est la capitale de Cuba."
+  },
+  {
+    "id": "r3-075",
+    "prompt": "Quel écrivain a créé le personnage de Pinocchio ?",
+    "choices": [
+      "Carlo Collodi",
+      "Les frères Grimm",
+      "Hans Christian Andersen",
+      "Lewis Carroll"
+    ],
+    "correctIndex": 0,
+    "category": "Littérature",
+    "explanation": "Pinocchio a été créé par Carlo Collodi."
+  },
+  {
+    "id": "r3-076",
+    "prompt": "Quelle est la capitale de la République dominicaine ?",
+    "choices": [
+      "San Juan",
+      "Saint-Domingue",
+      "La Havane",
+      "Kingston"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Saint-Domingue est la capitale de la République dominicaine."
+  },
+  {
+    "id": "r3-077",
+    "prompt": "Quelle est la planète la plus éloignée du Soleil dans le système solaire ?",
+    "choices": [
+      "Uranus",
+      "Neptune",
+      "Saturne",
+      "Jupiter"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "Neptune est la planète la plus éloignée du Soleil."
+  },
+  {
+    "id": "r3-078",
+    "prompt": "Qui a peint « Le Déjeuner sur l'herbe » ?",
+    "choices": [
+      "Claude Monet",
+      "Édouard Manet",
+      "Pierre-Auguste Renoir",
+      "Edgar Degas"
+    ],
+    "correctIndex": 1,
+    "category": "Art",
+    "explanation": "Le Déjeuner sur l'herbe a été peint par Édouard Manet."
+  },
+  {
+    "id": "r3-079",
+    "prompt": "Quelle est la capitale de la Jamaïque ?",
+    "choices": [
+      "Kingston",
+      "Nassau",
+      "Port-au-Prince",
+      "Bridgetown"
+    ],
+    "correctIndex": 0,
+    "category": "Géographie",
+    "explanation": "Kingston est la capitale de la Jamaïque."
+  },
+  {
+    "id": "r3-080",
+    "prompt": "Quel est le nombre de joueurs dans une équipe de basket-ball sur le terrain ?",
+    "choices": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "correctIndex": 1,
+    "category": "Sport",
+    "explanation": "Une équipe de basket-ball compte 5 joueurs sur le terrain."
+  },
+  {
+    "id": "r3-081",
+    "prompt": "Quelle est la capitale de la Tunisie ?",
+    "choices": [
+      "Tunis",
+      "Sfax",
+      "Sousse",
+      "Bizerte"
+    ],
+    "correctIndex": 0,
+    "category": "Géographie",
+    "explanation": "Tunis est la capitale de la Tunisie."
+  },
+  {
+    "id": "r3-082",
+    "prompt": "Quel est le nom du processus par lequel les plantes perdent de l'eau par leurs feuilles ?",
+    "choices": [
+      "La photosynthèse",
+      "La transpiration",
+      "La respiration",
+      "La germination"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "La transpiration est la perte d'eau des plantes par les feuilles."
+  },
+  {
+    "id": "r3-083",
+    "prompt": "Qui a écrit « Les Trois Mousquetaires » ?",
+    "choices": [
+      "Victor Hugo",
+      "Alexandre Dumas",
+      "Jules Verne",
+      "Stendhal"
+    ],
+    "correctIndex": 1,
+    "category": "Littérature",
+    "explanation": "Les Trois Mousquetaires est un roman d'Alexandre Dumas."
+  },
+  {
+    "id": "r3-084",
+    "prompt": "Quelle est la capitale du Sénégal ?",
+    "choices": [
+      "Saint-Louis",
+      "Dakar",
+      "Thiès",
+      "Ziguinchor"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Dakar est la capitale du Sénégal."
+  },
+  {
+    "id": "r3-085",
+    "prompt": "Quel instrument mesure les séismes ?",
+    "choices": [
+      "Le baromètre",
+      "Le sismographe",
+      "L'altimètre",
+      "Le thermomètre"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "Le sismographe enregistre les séismes."
+  },
+  {
+    "id": "r3-086",
+    "prompt": "Quelle est la capitale de l'Éthiopie ?",
+    "choices": [
+      "Nairobi",
+      "Addis-Abeba",
+      "Khartoum",
+      "Mogadiscio"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Addis-Abeba est la capitale de l'Éthiopie."
+  },
+  {
+    "id": "r3-087",
+    "prompt": "Quel peintre est connu pour ses peintures de nénuphars à Giverny ?",
+    "choices": [
+      "Edgar Degas",
+      "Claude Monet",
+      "Pierre-Auguste Renoir",
+      "Camille Pissarro"
+    ],
+    "correctIndex": 1,
+    "category": "Art",
+    "explanation": "Claude Monet a peint les nénuphars de son jardin à Giverny."
+  },
+  {
+    "id": "r3-088",
+    "prompt": "Quel est le nom de la monnaie unique utilisée par de nombreux pays européens ?",
+    "choices": [
+      "La livre",
+      "Le franc",
+      "L'euro",
+      "La couronne"
+    ],
+    "correctIndex": 2,
+    "category": "Culture",
+    "explanation": "L'euro est la monnaie commune de la zone euro."
+  },
+  {
+    "id": "r3-089",
+    "prompt": "Quelle est la capitale de la Côte d'Ivoire (politique) ?",
+    "choices": [
+      "Abidjan",
+      "Yamoussoukro",
+      "Bouaké",
+      "Daloa"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Yamoussoukro est la capitale politique de la Côte d'Ivoire."
+  },
+  {
+    "id": "r3-090",
+    "prompt": "Quel scientifique est célèbre pour la loi de la gravitation universelle ?",
+    "choices": [
+      "Galilée",
+      "Isaac Newton",
+      "Albert Einstein",
+      "Nicolas Copernic"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "Isaac Newton a formulé la loi de la gravitation universelle."
+  },
+  {
+    "id": "r3-091",
+    "prompt": "Quelle est la capitale du Cameroun ?",
+    "choices": [
+      "Douala",
+      "Yaoundé",
+      "Garoua",
+      "Bafoussam"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Yaoundé est la capitale du Cameroun."
+  },
+  {
+    "id": "r3-092",
+    "prompt": "Quel est l'animal le plus rapide du monde en piqué ?",
+    "choices": [
+      "L'aigle royal",
+      "Le faucon pèlerin",
+      "Le martinet",
+      "L'hirondelle"
+    ],
+    "correctIndex": 1,
+    "category": "Nature",
+    "explanation": "Le faucon pèlerin est l'animal le plus rapide en piqué."
+  },
+  {
+    "id": "r3-093",
+    "prompt": "Quelle est la capitale du Ghana ?",
+    "choices": [
+      "Accra",
+      "Lagos",
+      "Abuja",
+      "Kumasi"
+    ],
+    "correctIndex": 0,
+    "category": "Géographie",
+    "explanation": "Accra est la capitale du Ghana."
+  },
+  {
+    "id": "r3-094",
+    "prompt": "Qui a composé la « Lettre à Élise » ?",
+    "choices": [
+      "Mozart",
+      "Beethoven",
+      "Chopin",
+      "Liszt"
+    ],
+    "correctIndex": 1,
+    "category": "Musique",
+    "explanation": "La Lettre à Élise est attribuée à Ludwig van Beethoven."
+  },
+  {
+    "id": "r3-095",
+    "prompt": "Quelle est la capitale de la Jordanie ?",
+    "choices": [
+      "Amman",
+      "Beyrouth",
+      "Damas",
+      "Bagdad"
+    ],
+    "correctIndex": 0,
+    "category": "Géographie",
+    "explanation": "Amman est la capitale de la Jordanie."
+  },
+  {
+    "id": "r3-096",
+    "prompt": "Quel organe permet de voir ?",
+    "choices": [
+      "L'oreille",
+      "L'œil",
+      "Le nez",
+      "La peau"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "L'œil est l'organe de la vue."
+  },
+  {
+    "id": "r3-097",
+    "prompt": "Quelle est la capitale du Liban ?",
+    "choices": [
+      "Amman",
+      "Damas",
+      "Beyrouth",
+      "Le Caire"
+    ],
+    "correctIndex": 2,
+    "category": "Géographie",
+    "explanation": "Beyrouth est la capitale du Liban."
+  },
+  {
+    "id": "r3-098",
+    "prompt": "Qui a écrit « Candide » ?",
+    "choices": [
+      "Voltaire",
+      "Rousseau",
+      "Diderot",
+      "Montesquieu"
+    ],
+    "correctIndex": 0,
+    "category": "Littérature",
+    "explanation": "Candide est un conte philosophique de Voltaire."
+  },
+  {
+    "id": "r3-099",
+    "prompt": "Quelle est la capitale de l'Uruguay ?",
+    "choices": [
+      "Asuncion",
+      "Montevideo",
+      "Santiago",
+      "Lima"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Montevideo est la capitale de l'Uruguay."
+  },
+  {
+    "id": "r3-100",
+    "prompt": "Quel est le nom de la science qui étudie les étoiles et l'univers ?",
+    "choices": [
+      "La biologie",
+      "La géologie",
+      "L'astronomie",
+      "La météorologie"
+    ],
+    "correctIndex": 2,
+    "category": "Sciences",
+    "explanation": "L'astronomie est la science qui étudie l'univers."
+  }
+]

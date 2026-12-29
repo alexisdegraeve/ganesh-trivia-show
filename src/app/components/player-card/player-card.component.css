@@ -1,0 +1,98 @@
+﻿.player-card {
+  background: var(--card);
+  border: 2px solid #efe6d8;
+  border-radius: var(--radius);
+  padding: 14px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  box-shadow: var(--shadow);
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+  min-width: 0;
+}
+.player-card.active {
+  border-color: var(--teal);
+  box-shadow: 0 0 0 3px rgba(31,164,169,0.15), var(--shadow-lg);
+  transform: translateY(-2px);
+}
+.player-card.winner {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(246,196,83,0.25), var(--shadow-lg);
+}
+.player-card.eliminated {
+  opacity: 0.72;
+}
+.player-card.compact {
+  padding: 10px 8px;
+  gap: 6px;
+}
+.avatar-wrap {
+  position: relative;
+  display: inline-flex;
+}
+.you-badge {
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--saffron);
+  color: #fff;
+  font-size: 0.65rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+.meta {
+  text-align: center;
+  min-width: 0;
+  width: 100%;
+}
+.name {
+  font-weight: 800;
+  font-size: 0.95rem;
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 6px;
+}
+.compact .name { font-size: 0.82rem; margin-bottom: 4px; }
+.status-row { margin-bottom: 6px; }
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  border: 1px solid transparent;
+}
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+  flex-shrink: 0;
+}
+.status-pill.green { background: #eaf8ef; color: #1f8f52; border-color: #bfe8cd; }
+.status-pill.orange { background: #fff6df; color: #c36a04; border-color: #f6dea8; }
+.status-pill.red { background: #fdebea; color: #d44a38; border-color: #f5c9c4; }
+.status-pill.eliminated { background: #f3f1ee; color: #7a756f; border-color: #ddd7ce; }
+.status-pill.winner { background: #fff8dd; color: #b07a00; border-color: #f3de8a; }
+.pot {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.contrib {
+  margin-top: 4px;
+  font-size: 0.72rem;
+  color: var(--teal-deep);
+  font-weight: 700;
+}

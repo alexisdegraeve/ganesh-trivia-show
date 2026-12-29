@@ -1,0 +1,9 @@
+﻿<div class="timer" [class.active]="active()" [class.danger]="danger()" [class.critical]="critical()">
+  <div class="timer-header">
+    <span class="timer-label">{{ label() }}</span>
+    <span class="timer-value" aria-live="polite">{{ display() }}</span>
+  </div>
+  <div class="track" role="progressbar" [attr.aria-valuenow]="value()" aria-valuemin="0" [attr.aria-valuemax]="max()" [attr.aria-label]="label()">
+    <div class="fill" [style.width.%]="percent()"></div>
+  </div>
+</div>

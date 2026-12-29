@@ -1,0 +1,92 @@
+﻿<section class="duel-panel">
+  <header class="duel-header">
+    <p class="eyebrow">⚡ DUEL</p>
+    <h2 class="title">Le duel décisif</h2>
+    <p class="subtitle">
+      @if (challenger(); as c) {
+        <strong>{{ c.name }}</strong> est au rouge et choisit son adversaire !
+      }
+    </p>
+  </header>
+
+  <div class="versus">
+    <div class="fighter">
+      @if (challenger(); as c) {
+        <app-ganesh-avatar [mood]="'warning'" [color]="c.avatarColor" [label]="c.name" [size]="84" />
+        <p class="fighter-name">{{ c.name }}</p>
+        <p class="fighter-role challenger">Challenger</p>
+      }
+    </div>
+    <div class="vs">VS</div>
+    <div class="fighter">
+      @if (opponent(); as o) {
+        <app-ganesh-avatar [mood]="duel().result === 'opponent_eliminated' ? 'eliminated' : 'thinking'" [color]="o.avatarColor" [label]="o.name" [size]="84" />
+        <p class="fighter-name">{{ o.name }}</p>
+        <p class="fighter-role target">Défié(e)</p>
+      } @else {
+        <div class="mystery-opponent">?</div>
+        <p class="fighter-name">Adversaire</p>
+        <p class="fighter-role target">À choisir</p>
+      }
+    </div>
+  </div>
+
+  @if (needsTarget()) {
+    <div class="target-picker">
+      @if (isHumanChallenger()) {
+        <p class="picker-title">Choisissez l'adversaire à défier :</p>
+        <div class="picker-grid">
+          @for (p of candidates(); track p.id) {
+            <button type="button" class="pick-btn" (click)="onPick(p.id)">
+              <app-ganesh-avatar [mood]="'idle'" [color]="p.avatarColor" [label]="p.name" [size]="52" />
+              <span class="pick-name">{{ p.name }}</span>
+              <span class="pick-meta">{{ p.correctAnswers }} bonne(s) réponse(s)</span>
+              <span class="pick-cta">Défier</span>
+            </button>
+          }
+        </div>
+      } @else {
+        <p class="picker-title waiting">{{ challenger()?.name }} choisit son adversaire...</p>
+      }
+    </div>
+  }
+
+  @if (showQuestion() && question(); as q) {
+    <div class="duel-question">
+      <p class="duel-question-label">
+        @if (opponent(); as o) {
+          Question pour <strong>{{ o.name }}</strong> :
+        }
+      </p>
+      @if (q.category) {
+        <p class="category">{{ q.category }}</p>
+      }
+      <h3 class="prompt">{{ q.prompt }}</h3>
+
+      <div class="answers">
+        @for (choice of q.choices; track $index) {
+          <button
+            type="button"
+            class="answer-btn"
+            [class.correct]="lastAnswerCorrect() !== null && q.correctIndex === $index"
+            [class.dimmed]="lastAnswerCorrect() !== null && q.correctIndex !== $index"
+            [disabled]="!isHumanOpponent() || locked() || !!duel().result"
+            (click)="onAnswer($index)">
+            <span class="choice-letter">{{ letter($index) }}</span>
+            <span class="answer-text">{{ choice }}</span>
+          </button>
+        }
+      </div>
+
+      @if (!isHumanOpponent() && !duel().result) {
+        <p class="bot-answering">{{ opponent()?.name }} répond...</p>
+      }
+    </div>
+  }
+
+  @if (feedback(); as fb) {
+    <div class="feedback" [class]="'feedback ' + fb.kind" aria-live="polite">
+      <p>{{ fb.message }}</p>
+    </div>
+  }
+</section>

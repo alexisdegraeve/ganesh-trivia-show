@@ -1,0 +1,51 @@
+﻿<main class="lobby">
+  <div class="decor decor-a" aria-hidden="true"></div>
+  <div class="decor decor-b" aria-hidden="true"></div>
+
+  <section class="hero-card">
+    <p class="eyebrow">Le quiz festif</p>
+    <div class="title-row">
+      <div class="mascot">
+        <app-ganesh-avatar mood="celebrating" color="saffron" label="Ganesh" [size]="112" />
+      </div>
+      <div>
+        <h1 class="title">Les 12 Coups <span class="title-accent">de Ganesh</span></h1>
+        <p class="tagline">Le quiz où la sagesse a plusieurs trompes !</p>
+      </div>
+    </div>
+
+    <div class="rules">
+      <div class="rule">
+        <span class="rule-icon">👥</span>
+        <p><strong>4 joueurs</strong>, 1 seule place pour la finale.</p>
+      </div>
+      <div class="rule">
+        <span class="rule-icon">⚠️</span>
+        <p><strong>Une erreur</strong> = avertissement. <strong>Deux erreurs</strong> = duel.</p>
+      </div>
+      <div class="rule">
+        <span class="rule-icon">⏱️</span>
+        <p><strong>En finale</strong> : pile ou face, deux chronos, une victoire à partager.</p>
+      </div>
+    </div>
+
+    <form class="start-form" (ngSubmit)="start()">
+      <label class="name-label" for="playerName">Votre prénom (optionnel)</label>
+      <div class="form-row">
+        <input
+          id="playerName"
+          class="name-input"
+          type="text"
+          name="playerName"
+          maxlength="18"
+          placeholder="Vous"
+          [ngModel]="playerName()"
+          (ngModelChange)="playerName.set($event)"
+          autocomplete="nickname" />
+        <button type="submit" class="play-btn">Jouer</button>
+      </div>
+    </form>
+
+    <p class="disclaimer">Inspiré du format TV « Les 12 Coups de Midi » — hommage non officiel, sans réutilisation d'assets TF1.</p>
+  </section>
+</main>

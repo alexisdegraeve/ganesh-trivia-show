@@ -1,0 +1,21 @@
+﻿<article class="player-card" [class.active]="active()" [class.eliminated]="player().status === 'ELIMINATED'" [class.compact]="compact()" [class.winner]="isWinner() || player().status === 'WINNER'">
+  <div class="avatar-wrap">
+    <app-ganesh-avatar [mood]="mood()" [color]="player().avatarColor" [label]="player().name" [size]="compact() ? 56 : 76" />
+    @if (player().kind === 'human') {
+      <span class="you-badge">Vous</span>
+    }
+  </div>
+  <div class="meta">
+    <p class="name" [title]="player().name">{{ player().name }}</p>
+    <div class="status-row">
+      <span class="status-pill" [class]="'status-pill ' + statusClass()">
+        <span class="status-dot" aria-hidden="true"></span>
+        {{ statusLabel() }}
+      </span>
+    </div>
+    <p class="pot">{{ player().pot.toLocaleString('fr-FR') }} €</p>
+    @if (showContribution()) {
+      <p class="contrib">Finale : {{ player().finalCorrectAnswers }} bonne(s)</p>
+    }
+  </div>
+</article>

@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "r2-001",
+    "prompt": "Quelle est la capitale de la Norvège ?",
+    "choices": [
+      "Stockholm",
+      "Oslo",
+      "Copenhague",
+      "Helsinki"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Oslo est la capitale de la Norvège."
+  },
+  {
+    "id": "r2-002",
+    "prompt": "Quel est le plus grand désert du monde (toutes catégories) ?",
+    "choices": [
+      "Le Sahara",
+      "Le désert de Gobi",
+      "L'Antarctique",
+      "Le désert d'Arabie"
+    ],
+    "correctIndex": 2,
+    "category": "Géographie",
+    "explanation": "L'Antarctique est le plus grand désert du monde."
+  },
+  {
+    "id": "r2-003",
+    "prompt": "Qui a peint « Guernica » ?",
+    "choices": [
+      "Salvador Dalí",
+      "Pablo Picasso",
+      "Joan Miró",
+      "Henri Matisse"
+    ],
+    "correctIndex": 1,
+    "category": "Art",
+    "explanation": "Guernica a été peint par Pablo Picasso en 1937."
+  },
+  {
+    "id": "r2-004",
+    "prompt": "Quelle est la planète la plus grande du système solaire ?",
+    "choices": [
+      "Saturne",
+      "Neptune",
+      "Jupiter",
+      "Uranus"
+    ],
+    "correctIndex": 2,
+    "category": "Sciences",
+    "explanation": "Jupiter est la plus grande planète du système solaire."
+  },
+  {
+    "id": "r2-005",
+    "prompt": "En quelle année l'homme a-t-il marché sur la Lune pour la première fois ?",
+    "choices": [
+      "1965",
+      "1969",
+      "1972",
+      "1959"
+    ],
+    "correctIndex": 1,
+    "category": "Histoire",
+    "explanation": "Neil Armstrong a marché sur la Lune le 21 juillet 1969."
+  },
+  {
+    "id": "r2-006",
+    "prompt": "Quel est le symbole chimique du sodium ?",
+    "choices": [
+      "So",
+      "Na",
+      "Sd",
+      "Sn"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "Le sodium a pour symbole Na."
+  },
+  {
+    "id": "r2-007",
+    "prompt": "Quelle ville est traversée par la Tamise ?",
+    "choices": [
+      "Dublin",
+      "Londres",
+      "Édimbourg",
+      "Manchester"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "La Tamise traverse Londres."
+  },
+  {
+    "id": "r2-008",
+    "prompt": "Qui est l'auteur du « Seigneur des Anneaux » ?",
+    "choices": [
+      "C. S. Lewis",
+      "J. R. R. Tolkien",
+      "George Orwell",
+      "H. G. Wells"
+    ],
+    "correctIndex": 1,
+    "category": "Littérature",
+    "explanation": "Le Seigneur des Anneaux a été écrit par J. R. R. Tolkien."
+  },
+  {
+    "id": "r2-009",
+    "prompt": "Combien de joueurs composent une équipe de rugby à XV sur le terrain ?",
+    "choices": [
+      "11",
+      "13",
+      "15",
+      "7"
+    ],
+    "correctIndex": 2,
+    "category": "Sport",
+    "explanation": "Une équipe de rugby à XV compte 15 joueurs."
+  },
+  {
+    "id": "r2-010",
+    "prompt": "Quelle ville est la capitale du Portugal ?",
+    "choices": [
+      "Porto",
+      "Lisbonne",
+      "Faro",
+      "Coimbra"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Lisbonne est la capitale du Portugal, située sur le Tage."
+  },
+  {
+    "id": "r2-011",
+    "prompt": "Quel organe du corps humain produit l'insuline ?",
+    "choices": [
+      "Le foie",
+      "Le pancréas",
+      "L'estomac",
+      "La rate"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "Le pancréas produit l'insuline."
+  },
+  {
+    "id": "r2-012",
+    "prompt": "Qui a écrit « Le Comte de Monte-Cristo » ?",
+    "choices": [
+      "Victor Hugo",
+      "Alexandre Dumas",
+      "Gustave Flaubert",
+      "Honoré de Balzac"
+    ],
+    "correctIndex": 1,
+    "category": "Littérature",
+    "explanation": "Le Comte de Monte-Cristo est un roman d'Alexandre Dumas."
+  },
+  {
+    "id": "r2-013",
+    "prompt": "Quel pays a pour capitale Ottawa ?",
+    "choices": [
+      "Les États-Unis",
+      "Le Canada",
+      "L'Australie",
+      "La Nouvelle-Zélande"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Ottawa est la capitale du Canada."
+  },
+  {
+    "id": "r2-014",
+    "prompt": "Quelle est la vitesse de la lumière dans le vide (environ) ?",
+    "choices": [
+      "300 000 km/s",
+      "150 000 km/s",
+      "30 000 km/s",
+      "3 000 000 km/s"
+    ],
+    "correctIndex": 0,
+    "category": "Sciences",
+    "explanation": "La lumière se propage à environ 300 000 km/s dans le vide."
+  },
+  {
+    "id": "r2-015",
+    "prompt": "Qui a sculpté la Vénus de Milo ?",
+    "choices": [
+      "Phidias",
+      "Un auteur grec inconnu",
+      "Praxitèle",
+      "Auguste Rodin"
+    ],
+    "correctIndex": 1,
+    "category": "Art",
+    "explanation": "La Vénus de Milo est attribuée à un sculpteur grec inconnu."
+  },
+  {
+    "id": "r2-016",
+    "prompt": "Quelle est la monnaie de la Suisse ?",
+    "choices": [
+      "L'euro",
+      "Le franc suisse",
+      "La couronne",
+      "La livre"
+    ],
+    "correctIndex": 1,
+    "category": "Culture",
+    "explanation": "La monnaie de la Suisse est le franc suisse."
+  },
+  {
+    "id": "r2-017",
+    "prompt": "Quel est le plus long fleuve d'Afrique ?",
+    "choices": [
+      "Le Congo",
+      "Le Niger",
+      "Le Nil",
+      "Le Zambèze"
+    ],
+    "correctIndex": 2,
+    "category": "Géographie",
+    "explanation": "Le Nil est le plus long fleuve d'Afrique."
+  },
+  {
+    "id": "r2-018",
+    "prompt": "Quel animal est le plus grand félin du monde ?",
+    "choices": [
+      "Le lion",
+      "Le tigre",
+      "Le jaguar",
+      "Le léopard"
+    ],
+    "correctIndex": 1,
+    "category": "Nature",
+    "explanation": "Le tigre est le plus grand félin du monde."
+  },
+  {
+    "id": "r2-019",
+    "prompt": "En quelle année a commencé la Première Guerre mondiale ?",
+    "choices": [
+      "1912",
+      "1914",
+      "1916",
+      "1918"
+    ],
+    "correctIndex": 1,
+    "category": "Histoire",
+    "explanation": "La Première Guerre mondiale a commencé en 1914."
+  },
+  {
+    "id": "r2-020",
+    "prompt": "Quel est l'ingrédient principal du houmous ?",
+    "choices": [
+      "Le haricot rouge",
+      "Le pois chiche",
+      "La lentille",
+      "Le petit pois"
+    ],
+    "correctIndex": 1,
+    "category": "Cuisine",
+    "explanation": "Le houmous est préparé à base de pois chiches."
+  },
+  {
+    "id": "r2-021",
+    "prompt": "Quelle est la capitale de la Turquie ?",
+    "choices": [
+      "Istanbul",
+      "Ankara",
+      "Izmir",
+      "Antalya"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Ankara est la capitale de la Turquie."
+  },
+  {
+    "id": "r2-022",
+    "prompt": "Quel scientifique a proposé la théorie de l'évolution par sélection naturelle ?",
+    "choices": [
+      "Gregor Mendel",
+      "Charles Darwin",
+      "Louis Pasteur",
+      "Marie Curie"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "Charles Darwin a formulé la théorie de l'évolution par sélection naturelle."
+  },
+  {
+    "id": "r2-023",
+    "prompt": "Quel pays a remporté la Coupe du monde de football 2022 ?",
+    "choices": [
+      "La France",
+      "Le Brésil",
+      "L'Argentine",
+      "L'Allemagne"
+    ],
+    "correctIndex": 2,
+    "category": "Sport",
+    "explanation": "L'Argentine a remporté la Coupe du monde 2022."
+  },
+  {
+    "id": "r2-024",
+    "prompt": "Qui a peint « La Nuit étoilée » ?",
+    "choices": [
+      "Claude Monet",
+      "Vincent van Gogh",
+      "Paul Gauguin",
+      "Edvard Munch"
+    ],
+    "correctIndex": 1,
+    "category": "Art",
+    "explanation": "La Nuit étoilée est une œuvre de Vincent van Gogh."
+  },
+  {
+    "id": "r2-025",
+    "prompt": "Quel est le plus grand organe interne du corps humain ?",
+    "choices": [
+      "Le cœur",
+      "Le foie",
+      "Le poumon",
+      "Le rein"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "Le foie est le plus grand organe interne du corps humain."
+  },
+  {
+    "id": "r2-026",
+    "prompt": "Quelle est la capitale de l'Argentine ?",
+    "choices": [
+      "Santiago",
+      "Buenos Aires",
+      "Lima",
+      "Montevideo"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Buenos Aires est la capitale de l'Argentine."
+  },
+  {
+    "id": "r2-027",
+    "prompt": "Quel écrivain a créé le personnage de Sherlock Holmes ?",
+    "choices": [
+      "Agatha Christie",
+      "Arthur Conan Doyle",
+      "Edgar Allan Poe",
+      "Jules Verne"
+    ],
+    "correctIndex": 1,
+    "category": "Littérature",
+    "explanation": "Sherlock Holmes a été créé par Arthur Conan Doyle."
+  },
+  {
+    "id": "r2-028",
+    "prompt": "Quelle est la formule chimique du dioxyde de carbone ?",
+    "choices": [
+      "CO",
+      "CO2",
+      "O2",
+      "H2O"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "Le dioxyde de carbone a pour formule CO2."
+  },
+  {
+    "id": "r2-029",
+    "prompt": "Quel pays est le plus peuplé du monde en 2026 ?",
+    "choices": [
+      "La Chine",
+      "Les États-Unis",
+      "L'Inde",
+      "L'Indonésie"
+    ],
+    "correctIndex": 2,
+    "category": "Géographie",
+    "explanation": "L'Inde est le pays le plus peuplé du monde."
+  },
+  {
+    "id": "r2-030",
+    "prompt": "Qui a composé « La Flûte enchantée » ?",
+    "choices": [
+      "Beethoven",
+      "Mozart",
+      "Bach",
+      "Chopin"
+    ],
+    "correctIndex": 1,
+    "category": "Musique",
+    "explanation": "La Flûte enchantée est un opéra de Mozart."
+  },
+  {
+    "id": "r2-031",
+    "prompt": "Quel océan borde la côte ouest des États-Unis ?",
+    "choices": [
+      "L'océan Atlantique",
+      "L'océan Indien",
+      "L'océan Pacifique",
+      "L'océan Arctique"
+    ],
+    "correctIndex": 2,
+    "category": "Géographie",
+    "explanation": "La côte ouest des États-Unis borde l'océan Pacifique."
+  },
+  {
+    "id": "r2-032",
+    "prompt": "Quel est l'élément chimique dont le symbole est Au ?",
+    "choices": [
+      "L'argent",
+      "L'or",
+      "Le cuivre",
+      "L'aluminium"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "Au est le symbole chimique de l'or."
+  },
+  {
+    "id": "r2-033",
+    "prompt": "Quelle ville a accueilli les Jeux olympiques d'été de 2024 ?",
+    "choices": [
+      "Tokyo",
+      "Los Angeles",
+      "Paris",
+      "Rio de Janeiro"
+    ],
+    "correctIndex": 2,
+    "category": "Sport",
+    "explanation": "Les Jeux olympiques d'été de 2024 ont eu lieu à Paris."
+  },
+  {
+    "id": "r2-034",
+    "prompt": "Quel animal terrestre est le plus lourd du monde ?",
+    "choices": [
+      "Le rhinocéros",
+      "L'hippopotame",
+      "L'éléphant d'Afrique",
+      "La girafe"
+    ],
+    "correctIndex": 2,
+    "category": "Nature",
+    "explanation": "L'éléphant d'Afrique est l'animal terrestre le plus lourd."
+  },
+  {
+    "id": "r2-035",
+    "prompt": "Qui a écrit « L'Étranger » ?",
+    "choices": [
+      "Jean-Paul Sartre",
+      "Albert Camus",
+      "Marcel Proust",
+      "André Gide"
+    ],
+    "correctIndex": 1,
+    "category": "Littérature",
+    "explanation": "L'Étranger est un roman d'Albert Camus."
+  },
+  {
+    "id": "r2-036",
+    "prompt": "Quelle est la capitale de l'Égypte ?",
+    "choices": [
+      "Alexandrie",
+      "Le Caire",
+      "Gizeh",
+      "Louxor"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Le Caire est la capitale de l'Égypte."
+  },
+  {
+    "id": "r2-037",
+    "prompt": "Quel est le nom du processus de transformation de l'eau en glace ?",
+    "choices": [
+      "La fusion",
+      "La solidification",
+      "L'évaporation",
+      "La sublimation"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "La solidification est le passage de l'état liquide à l'état solide."
+  },
+  {
+    "id": "r2-038",
+    "prompt": "Quel peintre espagnol est connu pour le cubisme ?",
+    "choices": [
+      "Dalí",
+      "Picasso",
+      "Goya",
+      "Velázquez"
+    ],
+    "correctIndex": 1,
+    "category": "Art",
+    "explanation": "Pablo Picasso est l'un des fondateurs du cubisme."
+  },
+  {
+    "id": "r2-039",
+    "prompt": "Quel est le plus petit continent ?",
+    "choices": [
+      "L'Europe",
+      "L'Antarctique",
+      "L'Océanie",
+      "L'Amérique du Sud"
+    ],
+    "correctIndex": 2,
+    "category": "Géographie",
+    "explanation": "L'Océanie est le plus petit continent."
+  },
+  {
+    "id": "r2-040",
+    "prompt": "Combien de temps la Terre met-elle pour faire le tour du Soleil ?",
+    "choices": [
+      "24 heures",
+      "30 jours",
+      "365 jours environ",
+      "12 heures"
+    ],
+    "correctIndex": 2,
+    "category": "Sciences",
+    "explanation": "La Terre effectue une révolution autour du Soleil en environ 365 jours."
+  },
+  {
+    "id": "r2-041",
+    "prompt": "Quel est le fleuve qui traverse Paris ?",
+    "choices": [
+      "La Loire",
+      "La Seine",
+      "La Garonne",
+      "Le Rhône"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "La Seine traverse Paris."
+  },
+  {
+    "id": "r2-042",
+    "prompt": "Qui était le dieu principal de la mythologie grecque ?",
+    "choices": [
+      "Hadès",
+      "Poséidon",
+      "Zeus",
+      "Apollon"
+    ],
+    "correctIndex": 2,
+    "category": "Histoire",
+    "explanation": "Zeus est le roi des dieux dans la mythologie grecque."
+  },
+  {
+    "id": "r2-043",
+    "prompt": "Quelle vitamine est principalement produite par la peau sous l'effet du soleil ?",
+    "choices": [
+      "Vitamine A",
+      "Vitamine C",
+      "Vitamine D",
+      "Vitamine K"
+    ],
+    "correctIndex": 2,
+    "category": "Sciences",
+    "explanation": "La peau produit de la vitamine D sous l'effet du soleil."
+  },
+  {
+    "id": "r2-044",
+    "prompt": "Quel pays a inventé le papier ?",
+    "choices": [
+      "L'Inde",
+      "La Chine",
+      "L'Égypte",
+      "La Grèce"
+    ],
+    "correctIndex": 1,
+    "category": "Histoire",
+    "explanation": "Le papier a été inventé en Chine."
+  },
+  {
+    "id": "r2-045",
+    "prompt": "Quelle est la capitale de la Suède ?",
+    "choices": [
+      "Oslo",
+      "Stockholm",
+      "Helsinki",
+      "Riga"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Stockholm est la capitale de la Suède."
+  },
+  {
+    "id": "r2-046",
+    "prompt": "Quel sport est associé à Wimbledon ?",
+    "choices": [
+      "Le cricket",
+      "Le tennis",
+      "Le football",
+      "Le rugby"
+    ],
+    "correctIndex": 1,
+    "category": "Sport",
+    "explanation": "Wimbledon est un célèbre tournoi de tennis."
+  },
+  {
+    "id": "r2-047",
+    "prompt": "Quel est le nom du plus grand os du corps humain ?",
+    "choices": [
+      "Le tibia",
+      "Le fémur",
+      "L'humérus",
+      "Le radius"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "Le fémur est le plus grand os du corps humain."
+  },
+  {
+    "id": "r2-048",
+    "prompt": "Qui a écrit « 1984 » ?",
+    "choices": [
+      "Aldous Huxley",
+      "George Orwell",
+      "Ray Bradbury",
+      "H. G. Wells"
+    ],
+    "correctIndex": 1,
+    "category": "Littérature",
+    "explanation": "1984 est un roman de George Orwell."
+  },
+  {
+    "id": "r2-049",
+    "prompt": "Quel est le pays d'origine du sushi ?",
+    "choices": [
+      "La Chine",
+      "La Corée",
+      "Le Japon",
+      "La Thaïlande"
+    ],
+    "correctIndex": 2,
+    "category": "Cuisine",
+    "explanation": "Le sushi est une spécialité japonaise."
+  },
+  {
+    "id": "r2-050",
+    "prompt": "Quelle est la capitale du Kenya ?",
+    "choices": [
+      "Mombasa",
+      "Nairobi",
+      "Kampala",
+      "Dar es Salam"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Nairobi est la capitale du Kenya."
+  },
+  {
+    "id": "r2-051",
+    "prompt": "Quel instrument de musique possède 88 touches ?",
+    "choices": [
+      "L'orgue",
+      "Le piano",
+      "Le clavecin",
+      "L'accordéon"
+    ],
+    "correctIndex": 1,
+    "category": "Musique",
+    "explanation": "Un piano standard possède 88 touches."
+  },
+  {
+    "id": "r2-052",
+    "prompt": "Quelle est la planète la plus chaude du système solaire ?",
+    "choices": [
+      "Mercure",
+      "Vénus",
+      "Mars",
+      "Jupiter"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "Vénus est la planète la plus chaude du système solaire."
+  },
+  {
+    "id": "r2-053",
+    "prompt": "Quel célèbre navigateur a découvert l'Amérique en 1492 pour la couronne d'Espagne ?",
+    "choices": [
+      "Vasco de Gama",
+      "Christophe Colomb",
+      "Ferdinand Magellan",
+      "Marco Polo"
+    ],
+    "correctIndex": 1,
+    "category": "Histoire",
+    "explanation": "Christophe Colomb a traversé l'Atlantique en 1492."
+  },
+  {
+    "id": "r2-054",
+    "prompt": "Quelle est la capitale du Maroc ?",
+    "choices": [
+      "Casablanca",
+      "Marrakech",
+      "Rabat",
+      "Fès"
+    ],
+    "correctIndex": 2,
+    "category": "Géographie",
+    "explanation": "Rabat est la capitale du Maroc."
+  },
+  {
+    "id": "r2-055",
+    "prompt": "Quel est le plus grand oiseau du monde ?",
+    "choices": [
+      "L'aigle",
+      "L'autruche",
+      "L'albatros",
+      "Le condor"
+    ],
+    "correctIndex": 1,
+    "category": "Nature",
+    "explanation": "L'autruche est le plus grand oiseau du monde."
+  },
+  {
+    "id": "r2-056",
+    "prompt": "Qui a écrit « Madame Bovary » ?",
+    "choices": [
+      "Émile Zola",
+      "Gustave Flaubert",
+      "Stendhal",
+      "Honoré de Balzac"
+    ],
+    "correctIndex": 1,
+    "category": "Littérature",
+    "explanation": "Madame Bovary est un roman de Gustave Flaubert."
+  },
+  {
+    "id": "r2-057",
+    "prompt": "Quel est le langage principal utilisé pour styliser les pages web ?",
+    "choices": [
+      "HTML",
+      "Python",
+      "CSS",
+      "SQL"
+    ],
+    "correctIndex": 2,
+    "category": "Technologie",
+    "explanation": "CSS est le langage utilisé pour styliser les pages web."
+  },
+  {
+    "id": "r2-058",
+    "prompt": "Quelle est la capitale de la Corée du Sud ?",
+    "choices": [
+      "Busan",
+      "Séoul",
+      "Incheon",
+      "Tokyo"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Séoul est la capitale de la Corée du Sud."
+  },
+  {
+    "id": "r2-059",
+    "prompt": "Quel peintre est célèbre pour ses tournesols ?",
+    "choices": [
+      "Paul Cézanne",
+      "Vincent van Gogh",
+      "Henri Matisse",
+      "Edgar Degas"
+    ],
+    "correctIndex": 1,
+    "category": "Art",
+    "explanation": "Les Tournesols sont une série célèbre de Vincent van Gogh."
+  },
+  {
+    "id": "r2-060",
+    "prompt": "Quelle est l'unité de mesure de la fréquence ?",
+    "choices": [
+      "Le watt",
+      "Le hertz",
+      "Le joule",
+      "Le pascal"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "Le hertz mesure la fréquence."
+  },
+  {
+    "id": "r2-061",
+    "prompt": "Quel pays a pour capitale Varsovie ?",
+    "choices": [
+      "La Hongrie",
+      "La Pologne",
+      "La République tchèque",
+      "L'Ukraine"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Varsovie est la capitale de la Pologne."
+  },
+  {
+    "id": "r2-062",
+    "prompt": "Quel sport collectif se joue avec un ballon et un panier ?",
+    "choices": [
+      "Le volley-ball",
+      "Le basket-ball",
+      "Le handball",
+      "Le water-polo"
+    ],
+    "correctIndex": 1,
+    "category": "Sport",
+    "explanation": "Le basket-ball se joue en marquant dans un panier."
+  },
+  {
+    "id": "r2-063",
+    "prompt": "Qui a découvert la radioactivité avec Pierre Curie ?",
+    "choices": [
+      "Marie Curie",
+      "Rosalind Franklin",
+      "Ada Lovelace",
+      "Louis Pasteur"
+    ],
+    "correctIndex": 0,
+    "category": "Sciences",
+    "explanation": "Marie Curie a étudié la radioactivité avec Pierre Curie."
+  },
+  {
+    "id": "r2-064",
+    "prompt": "Quel est le plus grand fleuve d'Amérique du Sud ?",
+    "choices": [
+      "Le Paraná",
+      "L'Orénoque",
+      "L'Amazone",
+      "Le Magdalena"
+    ],
+    "correctIndex": 2,
+    "category": "Géographie",
+    "explanation": "L'Amazone est le plus grand fleuve d'Amérique du Sud."
+  },
+  {
+    "id": "r2-065",
+    "prompt": "Quel est le nom de la tour penchée célèbre en Italie ?",
+    "choices": [
+      "La tour de Pise",
+      "La tour de Sienne",
+      "La tour de Vérone",
+      "La tour de Naples"
+    ],
+    "correctIndex": 0,
+    "category": "Culture",
+    "explanation": "La tour penchée de Pise est un monument célèbre d'Italie."
+  },
+  {
+    "id": "r2-066",
+    "prompt": "Quel écrivain a créé Harry Potter ?",
+    "choices": [
+      "Suzanne Collins",
+      "J. K. Rowling",
+      "Philip Pullman",
+      "Roald Dahl"
+    ],
+    "correctIndex": 1,
+    "category": "Littérature",
+    "explanation": "Harry Potter a été créé par J. K. Rowling."
+  },
+  {
+    "id": "r2-067",
+    "prompt": "Quelle est la capitale de la Thaïlande ?",
+    "choices": [
+      "Hanoï",
+      "Bangkok",
+      "Phnom Penh",
+      "Jakarta"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Bangkok est la capitale de la Thaïlande."
+  },
+  {
+    "id": "r2-068",
+    "prompt": "Quel est le métal principal dans l'acier ?",
+    "choices": [
+      "Le cuivre",
+      "Le fer",
+      "L'aluminium",
+      "Le zinc"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "L'acier est principalement composé de fer."
+  },
+  {
+    "id": "r2-069",
+    "prompt": "Quel artiste a chanté « Thriller » ?",
+    "choices": [
+      "Prince",
+      "Michael Jackson",
+      "Stevie Wonder",
+      "Elton John"
+    ],
+    "correctIndex": 1,
+    "category": "Musique",
+    "explanation": "Thriller est un album et une chanson de Michael Jackson."
+  },
+  {
+    "id": "r2-070",
+    "prompt": "Quelle est la capitale du Pérou ?",
+    "choices": [
+      "Cusco",
+      "Lima",
+      "Bogota",
+      "Quito"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Lima est la capitale du Pérou."
+  },
+  {
+    "id": "r2-071",
+    "prompt": "Combien de pattes possède une araignée ?",
+    "choices": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "correctIndex": 1,
+    "category": "Nature",
+    "explanation": "Une araignée possède huit pattes."
+  },
+  {
+    "id": "r2-072",
+    "prompt": "Quel empire était dirigé par Jules César ?",
+    "choices": [
+      "L'Empire grec",
+      "L'Empire romain",
+      "L'Empire ottoman",
+      "L'Empire perse"
+    ],
+    "correctIndex": 1,
+    "category": "Histoire",
+    "explanation": "Jules César était un dirigeant de la Rome antique."
+  },
+  {
+    "id": "r2-073",
+    "prompt": "Quelle est la capitale de l'Irlande ?",
+    "choices": [
+      "Cork",
+      "Dublin",
+      "Belfast",
+      "Galway"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Dublin est la capitale de l'Irlande."
+  },
+  {
+    "id": "r2-074",
+    "prompt": "Quel est l'acide présent dans le citron ?",
+    "choices": [
+      "L'acide acétique",
+      "L'acide citrique",
+      "L'acide lactique",
+      "L'acide sulfurique"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "Le citron contient principalement de l'acide citrique."
+  },
+  {
+    "id": "r2-075",
+    "prompt": "Quel pays a donné naissance aux Jeux olympiques antiques ?",
+    "choices": [
+      "L'Italie",
+      "La Grèce",
+      "L'Égypte",
+      "La Turquie"
+    ],
+    "correctIndex": 1,
+    "category": "Histoire",
+    "explanation": "Les Jeux olympiques antiques sont nés en Grèce."
+  },
+  {
+    "id": "r2-076",
+    "prompt": "Quelle est la capitale de la Finlande ?",
+    "choices": [
+      "Oslo",
+      "Stockholm",
+      "Helsinki",
+      "Tallinn"
+    ],
+    "correctIndex": 2,
+    "category": "Géographie",
+    "explanation": "Helsinki est la capitale de la Finlande."
+  },
+  {
+    "id": "r2-077",
+    "prompt": "Quel est le plus grand reptile vivant ?",
+    "choices": [
+      "Le crocodile marin",
+      "Le python réticulé",
+      "Le dragon de Komodo",
+      "L'anaconda"
+    ],
+    "correctIndex": 0,
+    "category": "Nature",
+    "explanation": "Le crocodile marin est le plus grand reptile vivant."
+  },
+  {
+    "id": "r2-078",
+    "prompt": "Qui a peint « Le Cri » ?",
+    "choices": [
+      "Edvard Munch",
+      "Gustav Klimt",
+      "Egon Schiele",
+      "Paul Klee"
+    ],
+    "correctIndex": 0,
+    "category": "Art",
+    "explanation": "Le Cri est une œuvre d'Edvard Munch."
+  },
+  {
+    "id": "r2-079",
+    "prompt": "Quelle est la capitale de la Colombie ?",
+    "choices": [
+      "Medellín",
+      "Bogota",
+      "Cali",
+      "Carthagène"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Bogota est la capitale de la Colombie."
+  },
+  {
+    "id": "r2-080",
+    "prompt": "Quel est l'organe qui filtre le sang et produit l'urine ?",
+    "choices": [
+      "Le cœur",
+      "Le rein",
+      "Le poumon",
+      "L'intestin"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "Les reins filtrent le sang et produisent l'urine."
+  },
+  {
+    "id": "r2-081",
+    "prompt": "Quelle est la capitale de la Nouvelle-Zélande ?",
+    "choices": [
+      "Auckland",
+      "Wellington",
+      "Christchurch",
+      "Sydney"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Wellington est la capitale de la Nouvelle-Zélande."
+  },
+  {
+    "id": "r2-082",
+    "prompt": "Quel instrument mesure la pression atmosphérique ?",
+    "choices": [
+      "Le thermomètre",
+      "Le baromètre",
+      "L'hygromètre",
+      "L'anémomètre"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "Le baromètre mesure la pression atmosphérique."
+  },
+  {
+    "id": "r2-083",
+    "prompt": "Qui a écrit « Le Petit Nicolas » ?",
+    "choices": [
+      "René Goscinny",
+      "Jules Verne",
+      "Roald Dahl",
+      "Antoine de Saint-Exupéry"
+    ],
+    "correctIndex": 0,
+    "category": "Littérature",
+    "explanation": "Le Petit Nicolas a été créé par René Goscinny."
+  },
+  {
+    "id": "r2-084",
+    "prompt": "Quelle est la capitale de la Hongrie ?",
+    "choices": [
+      "Prague",
+      "Budapest",
+      "Vienne",
+      "Bratislava"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Budapest est la capitale de la Hongrie."
+  },
+  {
+    "id": "r2-085",
+    "prompt": "Quel sport se pratique sur la glace avec un palet ?",
+    "choices": [
+      "Le curling",
+      "Le hockey sur glace",
+      "Le patinage artistique",
+      "Le bobsleigh"
+    ],
+    "correctIndex": 1,
+    "category": "Sport",
+    "explanation": "Le hockey sur glace se joue avec un palet."
+  },
+  {
+    "id": "r2-086",
+    "prompt": "Quel est le nom du célèbre monument préhistorique en Angleterre ?",
+    "choices": [
+      "Stonehenge",
+      "Big Ben",
+      "Hadrian's Wall",
+      "Windsor Castle"
+    ],
+    "correctIndex": 0,
+    "category": "Histoire",
+    "explanation": "Stonehenge est un monument préhistorique situé en Angleterre."
+  },
+  {
+    "id": "r2-087",
+    "prompt": "Quelle est la capitale du Vietnam ?",
+    "choices": [
+      "Hô Chi Minh-Ville",
+      "Hanoï",
+      "Da Nang",
+      "Hué"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Hanoï est la capitale du Vietnam."
+  },
+  {
+    "id": "r2-088",
+    "prompt": "Quel est le symbole chimique du potassium ?",
+    "choices": [
+      "P",
+      "Po",
+      "K",
+      "Pt"
+    ],
+    "correctIndex": 2,
+    "category": "Sciences",
+    "explanation": "Le potassium a pour symbole chimique K."
+  },
+  {
+    "id": "r2-089",
+    "prompt": "Quel célèbre tableau représente la naissance de Vénus ?",
+    "choices": [
+      "Botticelli",
+      "Raphaël",
+      "Titien",
+      "Caravage"
+    ],
+    "correctIndex": 0,
+    "category": "Art",
+    "explanation": "La Naissance de Vénus a été peinte par Botticelli."
+  },
+  {
+    "id": "r2-090",
+    "prompt": "Quelle est la capitale du Chili ?",
+    "choices": [
+      "Valparaíso",
+      "Santiago",
+      "Lima",
+      "Buenos Aires"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Santiago est la capitale du Chili."
+  },
+  {
+    "id": "r2-091",
+    "prompt": "Quel animal fabrique le miel ?",
+    "choices": [
+      "La guêpe",
+      "L'abeille",
+      "Le bourdon",
+      "Le papillon"
+    ],
+    "correctIndex": 1,
+    "category": "Nature",
+    "explanation": "L'abeille produit le miel."
+  },
+  {
+    "id": "r2-092",
+    "prompt": "Qui a été le premier homme dans l'espace ?",
+    "choices": [
+      "Neil Armstrong",
+      "Youri Gagarine",
+      "Buzz Aldrin",
+      "John Glenn"
+    ],
+    "correctIndex": 1,
+    "category": "Histoire",
+    "explanation": "Youri Gagarine a été le premier homme dans l'espace en 1961."
+  },
+  {
+    "id": "r2-093",
+    "prompt": "Quelle est la capitale de l'Indonésie ?",
+    "choices": [
+      "Bali",
+      "Surabaya",
+      "Jakarta",
+      "Bandung"
+    ],
+    "correctIndex": 2,
+    "category": "Géographie",
+    "explanation": "Jakarta est la capitale de l'Indonésie."
+  },
+  {
+    "id": "r2-094",
+    "prompt": "Quel organe humain permet de pomper le sang ?",
+    "choices": [
+      "Le cerveau",
+      "Le cœur",
+      "Le foie",
+      "Le rein"
+    ],
+    "correctIndex": 1,
+    "category": "Sciences",
+    "explanation": "Le cœur pompe le sang dans l'organisme."
+  },
+  {
+    "id": "r2-095",
+    "prompt": "Quel compositeur allemand est devenu sourd à la fin de sa vie ?",
+    "choices": [
+      "Mozart",
+      "Bach",
+      "Beethoven",
+      "Schubert"
+    ],
+    "correctIndex": 2,
+    "category": "Musique",
+    "explanation": "Ludwig van Beethoven a continué à composer malgré sa surdité."
+  },
+  {
+    "id": "r2-096",
+    "prompt": "Quelle est la capitale de l'Afrique du Sud (administrative) ?",
+    "choices": [
+      "Le Cap",
+      "Pretoria",
+      "Johannesburg",
+      "Durban"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "Pretoria est la capitale administrative de l'Afrique du Sud."
+  },
+  {
+    "id": "r2-097",
+    "prompt": "Quel fruit a donné son nom à un ordinateur célèbre ?",
+    "choices": [
+      "La poire",
+      "La pomme",
+      "La cerise",
+      "La prune"
+    ],
+    "correctIndex": 1,
+    "category": "Culture",
+    "explanation": "Apple signifie pomme en anglais."
+  },
+  {
+    "id": "r2-098",
+    "prompt": "Combien de minutes compte une heure ?",
+    "choices": [
+      "30",
+      "45",
+      "60",
+      "90"
+    ],
+    "correctIndex": 2,
+    "category": "Culture",
+    "explanation": "Une heure compte 60 minutes."
+  },
+  {
+    "id": "r2-099",
+    "prompt": "Quel est le nom de la mer située entre la France et l'Angleterre ?",
+    "choices": [
+      "La mer du Nord",
+      "La Manche",
+      "La mer d'Irlande",
+      "La mer Baltique"
+    ],
+    "correctIndex": 1,
+    "category": "Géographie",
+    "explanation": "La Manche sépare la France et l'Angleterre."
+  },
+  {
+    "id": "r2-100",
+    "prompt": "Quel animal est célèbre pour sa mémoire et sa trompe ?",
+    "choices": [
+      "L'hippopotame",
+      "L'éléphant",
+      "Le rhinocéros",
+      "Le tapir"
+    ],
+    "correctIndex": 1,
+    "category": "Nature",
+    "explanation": "L'éléphant est connu pour sa trompe et son excellente mémoire."
+  }
+]
