@@ -19,9 +19,11 @@ export class DuelPanelComponent {
   readonly locked = input<boolean>(false);
   readonly feedback = input<FeedbackState | null>(null);
   readonly lastAnswerCorrect = input<boolean | null>(null);
+  readonly awaitingContinue = input<boolean>(false);
 
   readonly pickOpponent = output<PlayerId>();
   readonly answer = output<number>();
+  readonly continueAction = output<void>();
 
   readonly challenger = computed(() => this.players().find((p) => p.id === this.duel().challengerId) ?? null);
   readonly opponent = computed(() => {
@@ -34,6 +36,14 @@ export class DuelPanelComponent {
 
   readonly needsTarget = computed(() => this.duel().opponentId === null);
   readonly showQuestion = computed(() => this.duel().opponentId !== null && !!this.question());
+
+  readonly cardState = computed<'neutral' | 'pending' | 'correct' | 'wrong'>(() => {
+    const last = this.lastAnswerCorrect();
+    if (last === true) return 'correct';
+    if (last === false) return 'wrong';
+    if (this.locked() && !this.duel().result) return 'pending';
+    return 'neutral';
+  });
 
   onPick(id: PlayerId): void {
     if (!this.isHumanChallenger() || !this.needsTarget()) return;

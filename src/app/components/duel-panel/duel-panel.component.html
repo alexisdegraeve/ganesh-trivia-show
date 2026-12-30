@@ -52,7 +52,7 @@
   }
 
   @if (showQuestion() && question(); as q) {
-    <div class="duel-question">
+    <div class="duel-question" [class.state-pending]="cardState() === 'pending'" [class.state-wrong]="cardState() === 'wrong'" [class.state-correct]="cardState() === 'correct'">
       <p class="duel-question-label">
         @if (opponent(); as o) {
           Question pour <strong>{{ o.name }}</strong> :
@@ -87,6 +87,15 @@
   @if (feedback(); as fb) {
     <div class="feedback" [class]="'feedback ' + fb.kind" aria-live="polite">
       <p>{{ fb.message }}</p>
+    </div>
+  }
+
+  @if (awaitingContinue()) {
+    <div class="continue-row">
+      <button type="button" class="continue-btn" (click)="continueAction.emit()">
+        Continuer
+        <span class="continue-arrow" aria-hidden="true">→</span>
+      </button>
     </div>
   }
 </section>

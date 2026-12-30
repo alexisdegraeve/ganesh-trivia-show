@@ -12,7 +12,7 @@
 
   <p class="instruction">{{ instruction() }}</p>
 
-  <div class="question-card">
+  <div class="question-card" [class.state-pending]="cardState() === 'pending'" [class.state-wrong]="cardState() === 'wrong'" [class.state-correct]="cardState() === 'correct'">
     @if (category()) {
       <p class="category">{{ category() }}</p>
     }
@@ -73,6 +73,15 @@
   @if (feedback(); as fb) {
     <div class="feedback" [class]="'feedback ' + fb.kind" aria-live="polite">
       <p>{{ fb.message }}</p>
+    </div>
+  }
+
+  @if (awaitingContinue()) {
+    <div class="continue-row">
+      <button type="button" class="continue-btn" (click)="continueAction.emit()">
+        Joueur suivant
+        <span class="continue-arrow" aria-hidden="true">→</span>
+      </button>
     </div>
   }
 </section>

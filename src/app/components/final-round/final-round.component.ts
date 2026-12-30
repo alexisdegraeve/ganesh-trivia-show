@@ -43,6 +43,21 @@ export class FinalRoundComponent {
     return Math.min(tier, this.ladder().length) - 1;
   });
 
+  readonly leftFinalist = computed(() => {
+    const list = this.finalists();
+    return list.find((p) => p.kind !== 'human') ?? list[0] ?? null;
+  });
+
+  readonly rightFinalist = computed(() => {
+    const list = this.finalists();
+    return list.find((p) => p.kind === 'human') ?? list[1] ?? null;
+  });
+
+  readonly pyramidTiers = computed(() => {
+    // display from top (highest) to bottom (lowest) for pyramid visual
+    return this.ladder().map((value, index) => ({ value, index })).reverse();
+  });
+
   readonly coinLabel = computed(() => {
     const side = this.coinSide();
     if (!side) return null;

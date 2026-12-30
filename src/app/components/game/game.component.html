@@ -36,8 +36,10 @@
         [feedback]="feedback()"
         [revealMasked]="engine.revealMasked()"
         [lastAnswerCorrect]="engine.lastAnswerCorrect()"
+        [awaitingContinue]="engine.awaitingContinue()"
         (chooseRound1)="engine.answerRound1($event)"
-        (chooseRound2)="engine.answerRound2($event)" />
+        (chooseRound2)="engine.answerRound2($event)"
+        (continueAction)="engine.continueGame()" />
     }
 
     @if (isDuel() && duel(); as d) {
@@ -50,8 +52,10 @@
         [locked]="engine.inputLocked()"
         [feedback]="feedback()"
         [lastAnswerCorrect]="engine.lastAnswerCorrect()"
+        [awaitingContinue]="engine.awaitingContinue()"
         (pickOpponent)="engine.chooseDuelOpponent($event)"
-        (answer)="engine.answerDuel($event)" />
+        (answer)="engine.answerDuel($event)"
+        (continueAction)="engine.continueGame()" />
     }
 
     @if (showFinal()) {

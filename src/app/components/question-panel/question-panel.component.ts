@@ -18,9 +18,11 @@ export class QuestionPanelComponent {
   readonly feedback = input<FeedbackState | null>(null);
   readonly revealMasked = input<boolean>(false);
   readonly lastAnswerCorrect = input<boolean | null>(null);
+  readonly awaitingContinue = input<boolean>(false);
 
   readonly chooseRound1 = output<'visible' | 'masked'>();
   readonly chooseRound2 = output<number>();
+  readonly continueAction = output<void>();
 
   readonly title = computed(() => this.mode() === 'ROUND1' ? "Coup d'envoi" : 'Coup par coup');
   readonly instruction = computed(() =>
@@ -40,6 +42,14 @@ export class QuestionPanelComponent {
   readonly choices = computed(() => this.round2Question()?.choices ?? []);
 
   readonly round1Correct = computed(() => this.round1Question()?.correctAnswer ?? null);
+
+  readonly cardState = computed<'neutral' | 'pending' | 'correct' | 'wrong'>(() => {
+    const last = this.lastAnswerCorrect();
+    if (last === true) return 'correct';
+    if (last === false) return 'wrong';
+    if (this.locked()) return 'pending';
+    return 'neutral';
+  });
 
   canAnswer(): boolean {
     return this.isHumanTurn() && !this.locked();

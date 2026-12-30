@@ -1,10 +1,37 @@
-﻿<article class="player-card" [class.active]="active()" [class.eliminated]="player().status === 'ELIMINATED'" [class.compact]="compact()" [class.winner]="isWinner() || player().status === 'WINNER'">
+<article class="player-card" [class.active]="active()" [class.eliminated]="player().status === 'ELIMINATED'" [class.compact]="compact()" [class.winner]="isWinner() || player().status === 'WINNER'">
   <div class="avatar-wrap">
     <app-ganesh-avatar [mood]="mood()" [color]="player().avatarColor" [label]="player().name" [size]="compact() ? 56 : 76" />
     @if (player().kind === 'human') {
       <span class="you-badge">Vous</span>
     }
   </div>
+
+  <div class="lily" [class.lily-orange]="player().status === 'ORANGE'" [class.lily-red]="player().status === 'RED'" [class.lily-eliminated]="player().status === 'ELIMINATED'" [class.lily-winner]="player().status === 'WINNER'" aria-hidden="true">
+    <svg viewBox="0 0 120 60" class="lily-svg" focusable="false">
+      <defs>
+        <linearGradient id="petalG" x1="0" x2="0" y1="0" y2="1">
+          <stop offset="0%" stop-color="#d8f5a2"/>
+          <stop offset="100%" stop-color="#7fbf5a"/>
+        </linearGradient>
+      </defs>
+      <!-- water lily petals -->
+      <ellipse cx="60" cy="36" rx="46" ry="14" fill="#5fa35a" opacity="0.35" />
+      <g class="petals">
+        <ellipse cx="60" cy="20" rx="10" ry="20" fill="url(#petalG)" />
+        <ellipse cx="42" cy="26" rx="10" ry="18" fill="url(#petalG)" transform="rotate(-35 42 26)" />
+        <ellipse cx="78" cy="26" rx="10" ry="18" fill="url(#petalG)" transform="rotate(35 78 26)" />
+        <ellipse cx="30" cy="36" rx="10" ry="16" fill="url(#petalG)" transform="rotate(-70 30 36)" />
+        <ellipse cx="90" cy="36" rx="10" ry="16" fill="url(#petalG)" transform="rotate(70 90 36)" />
+        <ellipse cx="46" cy="40" rx="9" ry="16" fill="url(#petalG)" transform="rotate(-20 46 40)" />
+        <ellipse cx="74" cy="40" rx="9" ry="16" fill="url(#petalG)" transform="rotate(20 74 40)" />
+      </g>
+      <!-- center petal (status) -->
+      <circle cx="60" cy="32" r="7" class="lily-center" />
+      <!-- small highlight -->
+      <circle cx="58" cy="30" r="2" fill="rgba(255,255,255,0.6)" />
+    </svg>
+  </div>
+
   <div class="meta">
     <p class="name" [title]="player().name">{{ player().name }}</p>
     <div class="status-row">
@@ -13,7 +40,7 @@
         {{ statusLabel() }}
       </span>
     </div>
-    <p class="pot">{{ player().pot.toLocaleString('fr-FR') }} €</p>
+    <p class="pot">{{ player().pot.toLocaleString('fr-FR') }} ?</p>
     @if (showContribution()) {
       <p class="contrib">Finale : {{ player().finalCorrectAnswers }} bonne(s)</p>
     }

@@ -74,6 +74,8 @@ export class GameEngineService {
   readonly inputLocked = signal<boolean>(false);
   readonly revealMasked = signal<boolean>(false);
   readonly lastAnswerCorrect = signal<boolean | null>(null);
+  readonly awaitingContinue = signal<boolean>(false);
+  private pendingContinue: (() => void) | null = null;
 
   // timers/handles
   private botTimeout: ReturnType<typeof setTimeout> | null = null;
@@ -160,6 +162,8 @@ export class GameEngineService {
       this.inputLocked.set(false);
       this.revealMasked.set(false);
       this.lastAnswerCorrect.set(null);
+      this.awaitingContinue.set(false);
+      this.pendingContinue = null;
       this.message.set('Coup d\'envoi : à vous de jouer !');
       // Random starting player among the 4
       const allIds: PlayerId[] = ['human', 'bot-1', 'bot-2', 'bot-3'];
@@ -205,17 +209,17 @@ export class GameEngineService {
     if (correct) {
       this.patchPlayer(playerId, (p) => ({ ...p, correctAnswers: p.correctAnswers + 1, pot: p.pot + ROUND1_POT }));
       this.feedback.set({ kind: 'correct', message: `Bonne réponse ! ${q.explanation}` });
-      this.afterAnswerDelay(() => this.advanceAfterRound1Safe(playerId, false));
+      this.scheduleContinue(() => this.advanceAfterRound1Safe(playerId, false));
     } else {
       const newStatus = this.escalateStatus(player.status);
       this.patchPlayer(playerId, (p) => ({ ...p, wrongAnswers: p.wrongAnswers + 1, status: newStatus }));
       if (newStatus === 'ORANGE') {
         this.feedback.set({ kind: 'wrong', message: `Mauvaise réponse… Attention, ${player.name} passe en orange. ${q.explanation}` });
-        this.afterAnswerDelay(() => this.advanceAfterRound1Safe(playerId, false));
+        this.scheduleContinue(() => this.advanceAfterRound1Safe(playerId, false));
       } else {
         // RED -> duel
         this.feedback.set({ kind: 'danger', message: `Mauvaise réponse… ${player.name} passe au rouge ! Place au duel.` });
-        this.afterAnswerDelay(() => this.triggerDuel(playerId, 'ROUND1'));
+        this.scheduleContinue(() => this.triggerDuel(playerId, 'ROUND1'));
       }
     }
   }
@@ -264,16 +268,16 @@ export class GameEngineService {
     if (correct) {
       this.patchPlayer(playerId, (p) => ({ ...p, correctAnswers: p.correctAnswers + 1, pot: p.pot + ROUND2_POT }));
       this.feedback.set({ kind: 'correct', message: `Bonne réponse ! ${q.explanation}` });
-      this.afterAnswerDelay(() => this.advanceAfterRound2Safe(playerId));
+      this.scheduleContinue(() => this.advanceAfterRound2Safe(playerId));
     } else {
       const newStatus = this.escalateStatus(player.status);
       this.patchPlayer(playerId, (p) => ({ ...p, wrongAnswers: p.wrongAnswers + 1, status: newStatus }));
       if (newStatus === 'ORANGE') {
         this.feedback.set({ kind: 'wrong', message: `Mauvaise réponse… Attention, ${player.name} passe en orange. ${q.explanation}` });
-        this.afterAnswerDelay(() => this.advanceAfterRound2Safe(playerId));
+        this.scheduleContinue(() => this.advanceAfterRound2Safe(playerId));
       } else {
         this.feedback.set({ kind: 'danger', message: `Mauvaise réponse… ${player.name} passe au rouge ! Place au duel.` });
-        this.afterAnswerDelay(() => this.triggerDuel(playerId, 'ROUND2'));
+        this.scheduleContinue(() => this.triggerDuel(playerId, 'ROUND2'));
       }
     }
   }
@@ -292,6 +296,8 @@ export class GameEngineService {
   }
 
   private transitionToRound2(): void {
+    this.awaitingContinue.set(false);
+    this.pendingContinue = null;
     this.resetStatusesForNewRound();
     this.phase.set('ROUND2');
     this.message.set('Coup par coup : il ne doit en rester que deux !');
@@ -306,6 +312,8 @@ export class GameEngineService {
 
   private transitionToFinal(): void {
     this.clearTimers();
+    this.awaitingContinue.set(false);
+    this.pendingContinue = null;
     this.resetStatusesForNewRound();
     this.phase.set('ROUND3_COINFLIP');
     this.message.set('La finale ! Pile ou face pour la cagnotte.');
@@ -323,6 +331,8 @@ export class GameEngineService {
   // ---------- DUEL ----------
   private triggerDuel(challengerId: PlayerId, returnPhase: RoundKind): void {
     this.clearBotTimeout();
+    this.awaitingContinue.set(false);
+    this.pendingContinue = null;
     this.phase.set('DUEL');
     this.inputLocked.set(false);
     this.lastAnswerCorrect.set(null);
@@ -429,7 +439,7 @@ export class GameEngineService {
       this.feedback.set({ kind: 'wrong', message: `Mauvaise réponse… ${opponent.name} est éliminé(e) ! ${challenger.name} survit.` });
     }
 
-    this.afterAnswerDelay(() => this.resumeAfterDuel(), 2200);
+    this.scheduleContinue(() => this.resumeAfterDuel());
   }
 
   private resumeAfterDuel(): void {
@@ -789,6 +799,21 @@ export class GameEngineService {
     this.transitionTimeout = setTimeout(fn, ms);
   }
 
+  private scheduleContinue(fn: () => void): void {
+    this.clearTransitionTimeout();
+    this.pendingContinue = fn;
+    this.awaitingContinue.set(true);
+    this.message.set('Cliquez sur ? Continuer ? pour passer ? la suite.');
+  }
+
+  continueGame(): void {
+    const fn = this.pendingContinue;
+    if (!fn) return;
+    this.pendingContinue = null;
+    this.awaitingContinue.set(false);
+    fn();
+  }
+
   private clearBotTimeout(): void {
     if (this.botTimeout) { clearTimeout(this.botTimeout); this.botTimeout = null; }
   }
@@ -822,6 +847,8 @@ export class GameEngineService {
     this.winnerId.set(null);
     this.loserReason.set(null);
     this.inputLocked.set(false);
+    this.awaitingContinue.set(false);
+    this.pendingContinue = null;
   }
 
   getLadderForSide(side: CoinSide): number[] {

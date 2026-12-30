@@ -30,6 +30,39 @@
 .avatar-wrap {
   position: relative;
   display: inline-flex;
+  z-index: 2;
+}
+.lily {
+  width: 100%;
+  max-width: 120px;
+  margin: -10px auto -2px;
+  position: relative;
+  z-index: 1;
+}
+.lily-svg { width: 100%; height: auto; display: block; }
+.lily-center {
+  fill: #f6d56a;
+  stroke: #e2b84f;
+  stroke-width: 1;
+  transition: fill 180ms ease, stroke 180ms ease;
+}
+.lily.lily-orange .lily-center {
+  fill: #ff9a2a;
+  stroke: #ffcc80;
+  filter: drop-shadow(0 0 4px rgba(255, 140, 40, 0.8));
+}
+.lily.lily-red .lily-center {
+  fill: #ef3b3b;
+  stroke: #ff9a9a;
+  filter: drop-shadow(0 0 5px rgba(255, 60, 60, 0.9));
+}
+.lily.lily-eliminated {
+  filter: grayscale(0.9) opacity(0.7);
+}
+.lily.lily-winner .lily-center {
+  fill: #ffd34d;
+  stroke: #fff0a8;
+  filter: drop-shadow(0 0 6px rgba(255, 215, 80, 0.9));
 }
 .you-badge {
   position: absolute;
