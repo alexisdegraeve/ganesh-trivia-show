@@ -1,4 +1,4 @@
-﻿export type PlayerId = 'human' | 'bot-1' | 'bot-2' | 'bot-3';
+export type PlayerId = 'human' | 'bot-1' | 'bot-2' | 'bot-3';
 export type PlayerKind = 'human' | 'bot';
 export type PlayerStatus = 'GREEN' | 'ORANGE' | 'RED' | 'ELIMINATED' | 'WINNER';
 

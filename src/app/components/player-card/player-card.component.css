@@ -1,13 +1,15 @@
-﻿.player-card {
-  background: var(--card);
-  border: 2px solid #efe6d8;
+.player-card {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  border: 2px solid rgba(255, 255, 255, 0.45);
   border-radius: var(--radius);
   padding: 14px 12px;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 10px;
-  box-shadow: var(--shadow);
+  box-shadow: 0 8px 24px rgba(5, 20, 50, 0.18);
   transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
   min-width: 0;
 }

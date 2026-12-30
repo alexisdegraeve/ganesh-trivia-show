@@ -1,4 +1,4 @@
-﻿import { Injectable, computed, inject, signal } from '@angular/core';
+import { Injectable, computed, inject, signal } from '@angular/core';
 import {
   CoinSide,
   DUEL_POT_BONUS,
@@ -547,10 +547,13 @@ export class GameEngineService {
   }
 
   private dealFinalQuestion(): void {
+    this.lastAnswerCorrect.set(null);
+    this.feedback.set(null);
     if (this.round3Queue.length === 0) {
       // recycle
       this.questions.loadBanks().subscribe((banks) => {
         this.round3Queue = this.questions.shuffle([...banks.round3]);
+        this.lastAnswerCorrect.set(null);
         this.currentFinalQuestion.set(this.round3Queue.shift() ?? null);
       });
       return;

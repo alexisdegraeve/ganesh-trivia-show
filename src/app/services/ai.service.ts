@@ -1,4 +1,4 @@
-﻿import { Injectable } from '@angular/core';
+import { Injectable } from '@angular/core';
 import { Player, PlayerId } from '../models/game.models';
 import { ChoiceQuestion, Round1Question } from '../models/question.models';
 

@@ -1,4 +1,4 @@
-﻿import { ChangeDetectionStrategy, Component, computed, input, output } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, input, output } from '@angular/core';
 import { CoinSide, FeedbackState, Player, PlayerId } from '../../models/game.models';
 import { ChoiceQuestion } from '../../models/question.models';
 import { TimerBarComponent } from '../timer-bar/timer-bar.component';

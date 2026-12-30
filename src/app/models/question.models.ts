@@ -1,4 +1,4 @@
-﻿export interface Round1Question {
+export interface Round1Question {
   id: string;
   prompt: string;
   visibleAnswer: string;

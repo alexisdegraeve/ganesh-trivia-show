@@ -1,4 +1,4 @@
-﻿import { ChangeDetectionStrategy, Component, computed, input, output } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, input, output } from '@angular/core';
 import { ChoiceQuestion, Round1Question } from '../../models/question.models';
 import { FeedbackState, RoundKind } from '../../models/game.models';
 

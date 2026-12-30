@@ -1,4 +1,4 @@
-﻿import { ChangeDetectionStrategy, Component, computed, input } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, input } from '@angular/core';
 
 export type AvatarMood = 'idle' | 'thinking' | 'celebrating' | 'warning' | 'eliminated' | 'winner';
 export type AvatarColor = 'saffron' | 'teal' | 'coral' | 'plum';

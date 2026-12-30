@@ -1,4 +1,4 @@
-﻿import { ChangeDetectionStrategy, Component, computed, input } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, input } from '@angular/core';
 import { Player, PlayerStatus } from '../../models/game.models';
 import { GaneshAvatarComponent, AvatarMood } from '../ganesh-avatar/ganesh-avatar.component';
 
