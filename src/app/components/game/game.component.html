@@ -1,6 +1,6 @@
 <main class="game-page">
-  <div class="decor-lily lily-a" aria-hidden="true">
-    <svg viewBox="0 0 120 60" class="lily-svg" focusable="false">
+    <div class="decor-lily lily-a" aria-hidden="true">
+        <svg viewBox="0 0 120 60" class="lily-svg" focusable="false">
       <ellipse cx="60" cy="36" rx="46" ry="14" fill="#7bbf8a" opacity="0.25" />
       <g fill="#c6ecd0">
         <ellipse cx="60" cy="20" rx="10" ry="20" />
@@ -14,9 +14,9 @@
       <circle cx="60" cy="32" r="7" fill="#ffd88a" />
       <circle cx="58" cy="30" r="2" fill="rgba(255,255,255,0.7)" />
     </svg>
-  </div>
-  <div class="decor-lily lily-b" aria-hidden="true">
-    <svg viewBox="0 0 120 60" class="lily-svg" focusable="false">
+    </div>
+    <div class="decor-lily lily-b" aria-hidden="true">
+        <svg viewBox="0 0 120 60" class="lily-svg" focusable="false">
       <ellipse cx="60" cy="36" rx="46" ry="14" fill="#7bbf8a" opacity="0.25" />
       <g fill="#f3d3ea">
         <ellipse cx="60" cy="20" rx="10" ry="20" />
@@ -30,142 +30,76 @@
       <circle cx="60" cy="32" r="7" fill="#ffd0ea" />
       <circle cx="58" cy="30" r="2" fill="rgba(255,255,255,0.7)" />
     </svg>
-  </div>
-  <header class="topbar">
-    <div class="topbar-left">
-      <span class="phase-badge">{{ phaseLabel() }}</span>
     </div>
-
-    <div class="brand brand-logo" (click)="goHome()" (keydown.enter)="goHome()" (keydown.space)="goHome()" tabindex="0" role="button" aria-label="Retour à l'accueil">
-      <div class="brand-lockup">
-        <div class="brand-avatar">
-          <app-ganesh-avatar mood="celebrating" color="saffron" label="Ganesh" [size]="56" />
+    <header class="topbar">
+        <div class="topbar-left">
+            <span class="phase-badge">{{ phaseLabel() }}</span>
         </div>
-        <div class="brand-logo-stack">
-          <div class="brand-line-1">
-            <span class="brand-number">12</span>
-            <span class="brand-word">Coups</span>
-          </div>
-          <span class="brand-sub"><span class="brand-de">de</span> <span class="brand-ganesh">Ganesh</span></span>
+
+        <div class="brand brand-logo" (click)="goHome()" (keydown.enter)="goHome()" (keydown.space)="goHome()" tabindex="0" role="button" aria-label="Retour à l'accueil">
+            <div class="brand-lockup">
+                <div class="brand-avatar">
+                    <app-ganesh-avatar mood="celebrating" color="saffron" label="Ganesh" [size]="56" />
+                </div>
+                <div class="brand-logo-stack">
+                    <div class="brand-line-1">
+                        <span class="brand-number">12</span>
+                        <span class="brand-word">Coups</span>
+                    </div>
+                    <span class="brand-sub"><span class="brand-de">de</span> <span class="brand-ganesh">Ganesh</span></span>
+                </div>
+            </div>
         </div>
-      </div>
-    </div>
-  </header>
+    </header>
 
-  <section class="status-bar" aria-live="polite">
-    <p class="status-message">{{ message() }}</p>
-  </section>
+    <section class="status-bar" aria-live="polite">
+        <p class="status-message">{{ message() }}</p>
+    </section>
 
-  <section class="players-row" aria-label="Joueurs">
-    @for (p of players(); track p.id) {
-      <app-player-card
-        [player]="p"
-        [active]="p.id === activePlayerId() && (isRound1() || isRound2())"
-        [isWinner]="p.status === 'WINNER'"
-        [compact]="players().length > 3"
-        [showContribution]="isFinalPlay() || isGameOver()" />
-    }
-  </section>
+    <section class="players-row" aria-label="Joueurs">
+        @for (p of players(); track p.id) {
+        <app-player-card [player]="p" [active]="p.id === activePlayerId() && (isRound1() || isRound2())" [isWinner]="p.status === 'WINNER'" [compact]="players().length > 3" [showContribution]="isFinalPlay() || isGameOver()" /> }
+    </section>
 
-  <section class="stage">
-    @if (showQuestionPanel()) {
-      <app-question-panel
-        [mode]="activeRoundMode()"
-        [round1Question]="engine.currentRound1()"
-        [round2Question]="engine.currentRound2()"
-        [activePlayerName]="engine.activePlayer()?.name ?? ''"
-        [isHumanTurn]="engine.isHumanTurn()"
-        [locked]="engine.inputLocked()"
-        [feedback]="feedback()"
-        [revealMasked]="engine.revealMasked()"
-        [lastAnswerCorrect]="engine.lastAnswerCorrect()"
-        [awaitingContinue]="engine.awaitingContinue()"
-        (chooseRound1)="engine.answerRound1($event)"
-        (chooseRound2)="engine.answerRound2($event)"
-        (continueAction)="engine.continueGame()" />
-    }
+    <section class="stage">
+        @if (showQuestionPanel()) {
+        <app-question-panel [mode]="activeRoundMode()" [round1Question]="engine.currentRound1()" [round2Question]="engine.currentRound2()" [activePlayerName]="engine.activePlayer()?.name ?? ''" [isHumanTurn]="engine.isHumanTurn()" [locked]="engine.inputLocked()"
+            [feedback]="feedback()" [revealMasked]="engine.revealMasked()" [lastAnswerCorrect]="engine.lastAnswerCorrect()" [awaitingContinue]="engine.awaitingContinue()" (chooseRound1)="engine.answerRound1($event)" (chooseRound2)="engine.answerRound2($event)"
+            (continueAction)="engine.continueGame()" /> } @if (isDuel() && duel(); as d) {
+        <app-duel-panel [duel]="d" [players]="players()" [question]="engine.currentDuelQuestion()" [isHumanChallenger]="d.challengerId === 'human' && d.opponentId === null" [isHumanOpponent]="d.opponentId === 'human'" [locked]="engine.inputLocked()" [feedback]="feedback()"
+            [lastAnswerCorrect]="engine.lastAnswerCorrect()" [awaitingContinue]="engine.awaitingContinue()" (pickOpponent)="engine.chooseDuelOpponent($event)" (answer)="engine.answerDuel($event)" (continueAction)="engine.continueGame()" /> } @if (showFinal()) {
+        <app-final-round [phase]="isCoinFlip() ? 'ROUND3_COINFLIP' : 'ROUND3_PLAY'" [coinSide]="engine.coinSide()" [coinFlipping]="engine.coinFlipping()" [ladder]="engine.ladder()" [sharedCorrect]="engine.sharedCorrect()" [targetCorrect]="engine.targetCorrect()"
+            [timers]="engine.timers()" [activeFinalistId]="engine.activeFinalistId()" [finalists]="engine.remainingPlayers()" [question]="engine.currentFinalQuestion()" [isHumanTurn]="engine.isHumanTurn()" [locked]="engine.inputLocked()" [feedback]="feedback()"
+            [lastAnswerCorrect]="engine.lastAnswerCorrect()" [humanId]="'human'" [minContribution]="engine.finalMinContribution" (flipCoin)="engine.flipCoin()" (startFinal)="engine.startFinalRound()" (answerFinal)="engine.answerFinal($event)" /> } @if (isGameOver()) {
+        <section class="game-over">
+            <div class="game-over-card" [class.win]="humanWon()" [class.lose]="!humanWon()">
+                <div class="game-over-avatar">
+                    <app-ganesh-avatar [mood]="humanWon() ? 'winner' : 'warning'" [color]="humanWon() ? 'saffron' : 'teal'" [label]="humanWon() ? 'Ganesh heureux' : 'Ganesh encourageant'" [size]="120" />
+                </div>
+                <p class="game-over-eyebrow">Fin de partie</p>
+                @if (humanWon()) {
+                <h2 class="game-over-title">Victoire !</h2>
+                <p class="game-over-text">Ganesh sourit à votre sagesse ! Vous avez remporté la finale.</p>
+                } @else {
+                <h2 class="game-over-title">Belle partie !</h2>
+                <p class="game-over-text">
+                    @if (engine.loserReason()) { {{ engine.loserReason() }} } @else { Temps écoulé… La sagesse reviendra ! } @if (winner(); as w) {
+                    <span> {{ w.name }} remporte cette partie.</span> }
+                </p>
+                } @if (topTier() > 0 && engine.sharedCorrect() >= engine.targetCorrect()) {
+                <p class="prize">Palier atteint : <strong>{{ topTier().toLocaleString('fr-FR') }} €</strong></p>
+                }
 
-    @if (isDuel() && duel(); as d) {
-      <app-duel-panel
-        [duel]="d"
-        [players]="players()"
-        [question]="engine.currentDuelQuestion()"
-        [isHumanChallenger]="d.challengerId === 'human' && d.opponentId === null"
-        [isHumanOpponent]="d.opponentId === 'human'"
-        [locked]="engine.inputLocked()"
-        [feedback]="feedback()"
-        [lastAnswerCorrect]="engine.lastAnswerCorrect()"
-        [awaitingContinue]="engine.awaitingContinue()"
-        (pickOpponent)="engine.chooseDuelOpponent($event)"
-        (answer)="engine.answerDuel($event)"
-        (continueAction)="engine.continueGame()" />
-    }
+                <div class="game-over-actions">
+                    <button type="button" class="primary-btn" (click)="replay()">Rejouer</button>
+                    <button type="button" class="secondary-btn" (click)="goHome()">Accueil</button>
+                </div>
+            </div>
+        </section>
+        }
+    </section>
 
-    @if (showFinal()) {
-      <app-final-round
-        [phase]="isCoinFlip() ? 'ROUND3_COINFLIP' : 'ROUND3_PLAY'"
-        [coinSide]="engine.coinSide()"
-        [coinFlipping]="engine.coinFlipping()"
-        [ladder]="engine.ladder()"
-        [sharedCorrect]="engine.sharedCorrect()"
-        [targetCorrect]="engine.targetCorrect()"
-        [timers]="engine.timers()"
-        [activeFinalistId]="engine.activeFinalistId()"
-        [finalists]="engine.remainingPlayers()"
-        [question]="engine.currentFinalQuestion()"
-        [isHumanTurn]="engine.isHumanTurn()"
-        [locked]="engine.inputLocked()"
-        [feedback]="feedback()"
-        [lastAnswerCorrect]="engine.lastAnswerCorrect()"
-        [humanId]="'human'"
-        [minContribution]="engine.finalMinContribution"
-        (flipCoin)="engine.flipCoin()"
-        (startFinal)="engine.startFinalRound()"
-        (answerFinal)="engine.answerFinal($event)" />
-    }
-
-    @if (isGameOver()) {
-      <section class="game-over">
-        <div class="game-over-card" [class.win]="humanWon()" [class.lose]="!humanWon()">
-          <div class="game-over-avatar">
-            <app-ganesh-avatar
-              [mood]="humanWon() ? 'winner' : 'warning'"
-              [color]="humanWon() ? 'saffron' : 'teal'"
-              [label]="humanWon() ? 'Ganesh heureux' : 'Ganesh encourageant'"
-              [size]="120" />
-          </div>
-          <p class="game-over-eyebrow">Fin de partie</p>
-          @if (humanWon()) {
-            <h2 class="game-over-title">Victoire !</h2>
-            <p class="game-over-text">Ganesh sourit à votre sagesse ! Vous avez remporté la finale.</p>
-          } @else {
-            <h2 class="game-over-title">Belle partie !</h2>
-            <p class="game-over-text">
-              @if (engine.loserReason()) {
-                {{ engine.loserReason() }}
-              } @else {
-                Temps écoulé… La sagesse reviendra !
-              }
-              @if (winner(); as w) {
-                <span> {{ w.name }} remporte cette partie.</span>
-              }
-            </p>
-          }
-
-          @if (topTier() > 0 && engine.sharedCorrect() >= engine.targetCorrect()) {
-            <p class="prize">Palier atteint : <strong>{{ topTier().toLocaleString('fr-FR') }} €</strong></p>
-          }
-
-          <div class="game-over-actions">
-            <button type="button" class="primary-btn" (click)="replay()">Rejouer</button>
-            <button type="button" class="secondary-btn" (click)="goHome()">Accueil</button>
-          </div>
-        </div>
-      </section>
-    }
-  </section>
-
-  <footer class="game-footer">
-    <p>Hommage non officiel au format TV — aucune affiliation à TF1.</p>
-  </footer>
+    <footer class="game-footer">
+        <p>Hommage non officiel au format TV — aucune affiliation à TF1.</p>
+    </footer>
 </main>
