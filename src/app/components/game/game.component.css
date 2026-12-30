@@ -9,12 +9,12 @@
 .decor-lily {
   position: absolute;
   pointer-events: none;
-  opacity: 0.45;
+  opacity: 0.72;
   z-index: 0;
 }
 .decor-lily .lily-svg { width: 100%; height: auto; display: block; }
 .lily-a { width: 240px; top: 10px; left: -30px; transform: rotate(-10deg); }
-.lily-b { width: 220px; top: 120px; right: -20px; transform: rotate(12deg); opacity: 0.35; }
+.lily-b { width: 220px; top: 120px; right: -20px; transform: rotate(12deg); opacity: 0.58; }
 .topbar, .status-bar, .players-row, .stage, .game-footer { position: relative; z-index: 1; }
 :host {
   display: block;
@@ -33,7 +33,7 @@
   margin-bottom: 14px;
   flex-wrap: wrap;
 }
-.topbar-left { padding-top: 6px; }
+.topbar-right { padding-top: 6px; }
 .brand {
   display: inline-flex;
   align-items: center;
