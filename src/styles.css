@@ -39,9 +39,10 @@ body {
   font-family: 'Nunito', system-ui, -apple-system, sans-serif;
   color: var(--ink);
   background:
-    radial-gradient(ellipse 1000px 600px at 50% -10%, rgba(70, 140, 255, 0.35), transparent 70%),
-    radial-gradient(ellipse 700px 400px at 15% 20%, rgba(120, 200, 255, 0.12), transparent 70%),
-    linear-gradient(180deg, #0a1f4d 0%, #103a7a 45%, #0a2456 100%);
+    radial-gradient(ellipse 900px 520px at 15% 10%, rgba(255, 170, 210, 0.75), transparent 60%),
+    radial-gradient(ellipse 700px 500px at 85% 20%, rgba(190, 150, 255, 0.7), transparent 60%),
+    radial-gradient(ellipse 800px 500px at 50% 100%, rgba(255, 255, 255, 0.95), transparent 65%),
+    linear-gradient(135deg, #f7b7d7 0%, #c9a7f5 45%, #f6f0ff 75%, #ffffff 100%);
   min-height: 100dvh;
   line-height: 1.4;
 }

@@ -7,29 +7,21 @@
   position: relative;
   overflow: hidden;
   background:
-    radial-gradient(ellipse 900px 500px at 50% 0%, rgba(255,255,255,0.7), transparent 65%),
-    radial-gradient(ellipse 700px 400px at 20% 15%, rgba(200, 170, 255, 0.35), transparent 70%),
-    radial-gradient(ellipse 600px 350px at 80% 70%, rgba(140, 100, 220, 0.18), transparent 70%),
-    linear-gradient(180deg, #6a3fc2 0%, #b79af0 35%, #efe8ff 70%, #ffffff 100%);
+    radial-gradient(ellipse 900px 520px at 15% 10%, rgba(255, 170, 210, 0.75), transparent 60%),
+    radial-gradient(ellipse 700px 500px at 85% 20%, rgba(190, 150, 255, 0.7), transparent 60%),
+    radial-gradient(ellipse 800px 500px at 50% 100%, rgba(255, 255, 255, 0.95), transparent 65%),
+    linear-gradient(135deg, #f7b7d7 0%, #c9a7f5 45%, #f6f0ff 75%, #ffffff 100%);
 }
-.decor {
+.decor-lily {
   position: absolute;
-  border-radius: 50%;
-  filter: blur(2px);
   pointer-events: none;
+  opacity: 0.55;
+  filter: drop-shadow(0 8px 18px rgba(80, 50, 120, 0.12));
 }
-.decor-a {
-  width: 320px; height: 320px;
-  top: -80px; right: -40px;
-  background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.85), rgba(170, 130, 240, 0.25));
-  filter: blur(1px);
-}
-.decor-b {
-  width: 220px; height: 220px;
-  bottom: 30px; left: -40px;
-  background: radial-gradient(circle at 30% 30%, rgba(240, 230, 255, 0.9), rgba(120, 80, 200, 0.18));
-  filter: blur(1px);
-}
+.decor-lily .lily-svg { width: 100%; height: auto; display: block; }
+.lily-a { width: 260px; top: 30px; left: -20px; transform: rotate(-12deg); }
+.lily-b { width: 220px; right: 20px; top: 40px; transform: rotate(14deg); }
+.lily-c { width: 300px; left: 50%; bottom: -10px; transform: translateX(-50%) rotate(-4deg); opacity: 0.35; }
 .hero-card {
   position: relative;
   width: min(760px, 100%);
@@ -57,19 +49,30 @@
   flex-direction: column;
   align-items: center;
   text-align: center;
-  gap: 8px;
+  gap: 10px;
   margin-bottom: 28px;
 }
-.mascot { flex-shrink: 0; margin-bottom: 4px; }
+.logo-lockup {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: center;
+}
+.mascot { flex-shrink: 0; }
 .logo-stack {
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: flex-start;
   line-height: 0.95;
+}
+.logo-line-1 {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
 }
 .logo-number {
   font-family: 'Baloo 2', 'Nunito', sans-serif;
-  font-size: clamp(4.5rem, 12vw, 7.5rem);
+  font-size: clamp(3.8rem, 9vw, 6.2rem);
   font-weight: 800;
   color: #6a35c9;
   letter-spacing: -0.02em;
@@ -78,13 +81,12 @@
 }
 .logo-word {
   font-family: 'Baloo 2', 'Nunito', sans-serif;
-  font-size: clamp(2rem, 5vw, 3.4rem);
+  font-size: clamp(2rem, 5vw, 3.2rem);
   font-weight: 800;
   color: #3b2a5a;
-  margin-top: 6px;
 }
 .logo-sub {
-  margin-top: 8px;
+  margin-top: 6px;
   font-family: 'Baloo 2', 'Nunito', sans-serif;
   font-weight: 800;
   color: #3b2a5a;

@@ -1,18 +1,68 @@
 <main class="lobby">
-  <div class="decor decor-a" aria-hidden="true"></div>
-  <div class="decor decor-b" aria-hidden="true"></div>
+  <div class="decor-lily lily-a" aria-hidden="true">
+    <svg viewBox="0 0 120 60" class="lily-svg" focusable="false">
+      <ellipse cx="60" cy="36" rx="46" ry="14" fill="#7bbf8a" opacity="0.25" />
+      <g fill="#c6ecd0">
+        <ellipse cx="60" cy="20" rx="10" ry="20" />
+        <ellipse cx="42" cy="26" rx="10" ry="18" transform="rotate(-35 42 26)" />
+        <ellipse cx="78" cy="26" rx="10" ry="18" transform="rotate(35 78 26)" />
+        <ellipse cx="30" cy="36" rx="10" ry="16" transform="rotate(-70 30 36)" />
+        <ellipse cx="90" cy="36" rx="10" ry="16" transform="rotate(70 90 36)" />
+        <ellipse cx="46" cy="40" rx="9" ry="16" transform="rotate(-20 46 40)" />
+        <ellipse cx="74" cy="40" rx="9" ry="16" transform="rotate(20 74 40)" />
+      </g>
+      <circle cx="60" cy="32" r="7" fill="#ffd88a" />
+      <circle cx="58" cy="30" r="2" fill="rgba(255,255,255,0.7)" />
+    </svg>
+  </div>
+  <div class="decor-lily lily-b" aria-hidden="true">
+    <svg viewBox="0 0 120 60" class="lily-svg" focusable="false">
+      <ellipse cx="60" cy="36" rx="46" ry="14" fill="#7bbf8a" opacity="0.25" />
+      <g fill="#d7c8f5">
+        <ellipse cx="60" cy="20" rx="10" ry="20" />
+        <ellipse cx="42" cy="26" rx="10" ry="18" transform="rotate(-35 42 26)" />
+        <ellipse cx="78" cy="26" rx="10" ry="18" transform="rotate(35 78 26)" />
+        <ellipse cx="30" cy="36" rx="10" ry="16" transform="rotate(-70 30 36)" />
+        <ellipse cx="90" cy="36" rx="10" ry="16" transform="rotate(70 90 36)" />
+        <ellipse cx="46" cy="40" rx="9" ry="16" transform="rotate(-20 46 40)" />
+        <ellipse cx="74" cy="40" rx="9" ry="16" transform="rotate(20 74 40)" />
+      </g>
+      <circle cx="60" cy="32" r="7" fill="#ffd0ea" />
+      <circle cx="58" cy="30" r="2" fill="rgba(255,255,255,0.7)" />
+    </svg>
+  </div>
+  <div class="decor-lily lily-c" aria-hidden="true">
+    <svg viewBox="0 0 120 60" class="lily-svg" focusable="false">
+      <ellipse cx="60" cy="36" rx="46" ry="14" fill="#7bbf8a" opacity="0.25" />
+      <g fill="#f3d3ea">
+        <ellipse cx="60" cy="20" rx="10" ry="20" />
+        <ellipse cx="42" cy="26" rx="10" ry="18" transform="rotate(-35 42 26)" />
+        <ellipse cx="78" cy="26" rx="10" ry="18" transform="rotate(35 78 26)" />
+        <ellipse cx="30" cy="36" rx="10" ry="16" transform="rotate(-70 30 36)" />
+        <ellipse cx="90" cy="36" rx="10" ry="16" transform="rotate(70 90 36)" />
+        <ellipse cx="46" cy="40" rx="9" ry="16" transform="rotate(-20 46 40)" />
+        <ellipse cx="74" cy="40" rx="9" ry="16" transform="rotate(20 74 40)" />
+      </g>
+      <circle cx="60" cy="32" r="7" fill="#ffe3a3" />
+      <circle cx="58" cy="30" r="2" fill="rgba(255,255,255,0.7)" />
+    </svg>
+  </div>
 
   <section class="hero-card">
     <p class="eyebrow">Le quiz festif</p>
 
     <div class="hero-brand">
-      <div class="mascot">
-        <app-ganesh-avatar mood="celebrating" color="saffron" label="Ganesh" [size]="132" />
-      </div>
-      <div class="logo-stack" aria-label="Les 12 Coups de Ganesh">
-        <span class="logo-number">12</span>
-        <span class="logo-word">Coups</span>
-        <span class="logo-sub"><span class="logo-de">de</span> <span class="logo-ganesh">Ganesh</span></span>
+      <div class="logo-lockup">
+        <div class="mascot">
+          <app-ganesh-avatar mood="celebrating" color="saffron" label="Ganesh" [size]="120" />
+        </div>
+        <div class="logo-stack" aria-label="12 Coups de Ganesh">
+          <div class="logo-line-1">
+            <span class="logo-number">12</span>
+            <span class="logo-word">Coups</span>
+          </div>
+          <span class="logo-sub"><span class="logo-de">de</span> <span class="logo-ganesh">Ganesh</span></span>
+        </div>
       </div>
       <p class="tagline">Le quiz où la sagesse a plusieurs trompes !</p>
     </div>
