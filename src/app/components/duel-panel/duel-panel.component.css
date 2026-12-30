@@ -1,9 +1,11 @@
 .duel-panel {
-  background: linear-gradient(180deg, #2a0f1a 0%, #5a1622 45%, #2a0f1a 100%);
-  border: 1px solid #a04050;
+  background: linear-gradient(180deg, rgba(42, 15, 26, 0.82) 0%, rgba(90, 22, 34, 0.78) 45%, rgba(42, 15, 26, 0.82) 100%);
+  border: 1px solid rgba(200, 90, 110, 0.45);
   border-radius: 6px;
   padding: 24px;
-  box-shadow: 0 16px 40px rgba(20, 5, 10, 0.45);
+  box-shadow: 0 16px 40px rgba(20, 5, 10, 0.35);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
   color: #fff;
 }
 .duel-header { text-align: center; margin-bottom: 20px; }

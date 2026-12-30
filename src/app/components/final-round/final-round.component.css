@@ -1,9 +1,11 @@
 .final-panel {
-  background: linear-gradient(180deg, #0f2f6a 0%, #163f8a 100%);
-  border: 1px solid #2d5ea8;
+  background: linear-gradient(180deg, rgba(15, 47, 106, 0.82) 0%, rgba(22, 63, 138, 0.78) 100%);
+  border: 1px solid rgba(80, 140, 220, 0.45);
   border-radius: 6px;
   padding: 24px;
-  box-shadow: 0 16px 40px rgba(5, 20, 60, 0.35);
+  box-shadow: 0 16px 40px rgba(5, 20, 60, 0.28);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
   color: #fff;
 }
 .final-header { text-align: center; margin-bottom: 22px; }

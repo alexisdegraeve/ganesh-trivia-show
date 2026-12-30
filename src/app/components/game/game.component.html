@@ -1,11 +1,18 @@
 <main class="game-page">
   <header class="topbar">
-    <div class="brand" (click)="goHome()" (keydown.enter)="goHome()" (keydown.space)="goHome()" tabindex="0" role="button" aria-label="Retour à l'accueil">
-      <span class="brand-icon">🐘</span>
-      <span class="brand-name">Les 12 Coups <span class="brand-accent">de Ganesh</span></span>
-    </div>
-    <div class="topbar-right">
+    <div class="topbar-left">
       <span class="phase-badge">{{ phaseLabel() }}</span>
+    </div>
+
+    <div class="brand brand-logo" (click)="goHome()" (keydown.enter)="goHome()" (keydown.space)="goHome()" tabindex="0" role="button" aria-label="Retour à l'accueil">
+      <div class="brand-logo-stack">
+        <div class="brand-avatar">
+          <app-ganesh-avatar mood="celebrating" color="saffron" label="Ganesh" [size]="54" />
+        </div>
+        <span class="brand-number">12</span>
+        <span class="brand-word">Coups</span>
+        <span class="brand-sub"><span class="brand-de">de</span> <span class="brand-ganesh">Ganesh</span></span>
+      </div>
     </div>
   </header>
 

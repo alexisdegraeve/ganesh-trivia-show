@@ -1,162 +1,162 @@
-<section class="final-panel">
-  <header class="final-header">
-    <p class="eyebrow">La finale</p>
-    <h2 class="title">Le face-?-face</h2>
-    <p class="subtitle">Deux joueurs, deux chronos, une cagnotte ? d?bloquer ensemble.</p>
-  </header>
-
-  @if (phase() === 'ROUND3_COINFLIP') {
-    <div class="coin-phase">
-      <p class="coin-intro">Pile ou face pour la cagnotte !</p>
-
-      <div class="coin-scene">
-        <div class="coin" [class.flipping]="coinFlipping()" [class.show-face]="coinSide() === 'FACE'" [class.show-pile]="coinSide() === 'PILE'">
-          <div class="coin-face coin-face-front">
-            <div class="coin-ganesh" aria-hidden="true">
-              <svg viewBox="0 0 80 80" class="coin-ganesh-svg">
-                <circle cx="40" cy="40" r="28" fill="#FDE8B2" />
-                <ellipse cx="18" cy="40" rx="10" ry="14" fill="#F4A623" />
-                <ellipse cx="18" cy="40" rx="6" ry="9" fill="#FDE8B2" />
-                <ellipse cx="62" cy="40" rx="10" ry="14" fill="#F4A623" />
-                <ellipse cx="62" cy="40" rx="6" ry="9" fill="#FDE8B2" />
-                <circle cx="40" cy="40" r="22" fill="#F9D27A" />
-                <path d="M30 24 L36 14 L40 20 L44 14 L50 24 Z" fill="#D97706" />
-                <circle cx="40" cy="16" r="3" fill="#F6C453" />
-                <path d="M40 30 L37 36 L43 36 Z" fill="#F6C453" />
-                <circle cx="34" cy="40" r="2.8" fill="#2B2A28" />
-                <circle cx="46" cy="40" r="2.8" fill="#2B2A28" />
-                <circle cx="35" cy="39" r="1" fill="#fff" />
-                <circle cx="47" cy="39" r="1" fill="#fff" />
-                <path d="M40 43 C38 48 35 52 36 56 C37 60 43 61 45 58 C47 55 46 52 44 51" fill="none" stroke="#D97706" stroke-width="2.5" stroke-linecap="round" />
-                <path d="M35 50 Q40 54 45 50" fill="none" stroke="#5A3A2A" stroke-width="1.5" stroke-linecap="round" />
-              </svg>
-            </div>
-            <span class="coin-label">FACE</span>
-            <span class="coin-sub">Ganesh</span>
-          </div>
-          <div class="coin-face coin-face-back">
-            <span class="coin-pile-text">PILE</span>
-            <span class="coin-sub">Pile</span>
-          </div>
-        </div>
-      </div>
-
-      @if (coinSide(); as side) {
-        <p class="coin-result" aria-live="polite">{{ coinResultText() }}</p>
-        <div class="ladder-preview">
-          @for (tier of ladder(); track $index) {
-            <span class="ladder-chip">{{ tier.toLocaleString('fr-FR') }} ?</span>
-          }
-        </div>
-      }
-
-      <div class="coin-actions">
-        @if (!coinSide()) {
-          <button type="button" class="primary-btn" (click)="onFlip()" [disabled]="coinFlipping()">
-            {{ coinFlipping() ? 'La pi?ce tourne...' : 'Lancer la pi?ce' }}
-          </button>
-        } @else {
-          <button type="button" class="primary-btn" (click)="onStart()">
-            Lancer la finale
-          </button>
-        }
-      </div>
-    </div>
-  }
-
-  @if (phase() === 'ROUND3_PLAY') {
-    <div class="play-phase">
-      <div class="score-strip">
-        <span class="score-pill">Bonnes r?ponses : <strong>{{ sharedCorrect() }} / {{ targetCorrect() }}</strong></span>
-        <span class="score-pill muted">Chaque joueur doit contribuer au moins {{ minContribution() }} bonnes r?ponses.</span>
-      </div>
-
-      <div class="final-arena">
-        <div class="finalist-side left" [class.active]="leftFinalist() && isActive(leftFinalist()!.id)">
-          @if (leftFinalist(); as p) {
-            <div class="finalist-head">
-              <app-ganesh-avatar [mood]="isActive(p.id) ? 'thinking' : 'idle'" [color]="p.avatarColor" [label]="p.name" [size]="84" />
-              <div class="finalist-meta">
-                <p class="side-label">Ordinateur</p>
-                <p class="finalist-name">{{ p.name }}</p>
-                <p class="finalist-contrib">Contribution : {{ contribution(p) }} bonne(s)</p>
-              </div>
-            </div>
-            <div class="finalist-timer-wrap">
-              <app-timer-bar [value]="timerFor(p.id)" [max]="60" [label]="isActive(p.id) ? 'Chrono en cours' : 'Chrono en pause'" [active]="isActive(p.id)" />
-            </div>
-          }
-        </div>
-
-        <div class="pyramid" aria-label="Pyramide des paliers">
-          <p class="pyramid-title">Paliers</p>
-          <div class="pyramid-stack">
-            @for (tier of pyramidTiers(); track tier.index) {
-              <div class="pyramid-tier"
-                   [class.reached]="tierReached(tier.index)"
-                   [class.current]="currentTierIndex() === tier.index"
-                   [style.width.%]="55 + (tier.index * 15)">
-                <span class="pyramid-value">{{ tier.value.toLocaleString('fr-FR') }} ?</span>
-              </div>
-            }
-          </div>
-          <p class="pyramid-foot">{{ sharedCorrect() }} / {{ targetCorrect() }} bonnes r?ponses</p>
-        </div>
-
-        <div class="finalist-side right" [class.active]="rightFinalist() && isActive(rightFinalist()!.id)">
-          @if (rightFinalist(); as p) {
-            <div class="finalist-head">
-              <app-ganesh-avatar [mood]="isActive(p.id) ? 'thinking' : 'idle'" [color]="p.avatarColor" [label]="p.name" [size]="84" />
-              <div class="finalist-meta">
-                <p class="side-label you">Vous</p>
-                <p class="finalist-name">{{ p.name }}</p>
-                <p class="finalist-contrib">Contribution : {{ contribution(p) }} bonne(s)</p>
-              </div>
-            </div>
-            <div class="finalist-timer-wrap">
-              <app-timer-bar [value]="timerFor(p.id)" [max]="60" [label]="isActive(p.id) ? 'Chrono en cours' : 'Chrono en pause'" [active]="isActive(p.id)" />
-            </div>
-          }
-        </div>
-      </div>
-
-      <div class="question-card" [class.state-pending]="locked() && lastAnswerCorrect() === null" [class.state-wrong]="lastAnswerCorrect() === false" [class.state-correct]="lastAnswerCorrect() === true">
-        @if (question(); as q) {
-          <div class="question-top">
-            <p class="category">{{ q.category }}</p>
-            <p class="turn-indicator" aria-live="polite">
-              @if (isHumanTurn()) {
-                <span class="turn-you">? vous de r?pondre !</span>
-              } @else {
-                <span>Au tour de l'adversaire...</span>
-              }
-            </p>
-          </div>
-          <h3 class="prompt">{{ q.prompt }}</h3>
-          <div class="answers">
-            @for (choice of q.choices; track $index) {
-              <button
-                type="button"
-                class="answer-btn"
-                [class.correct]="lastAnswerCorrect() !== null && q.correctIndex === $index"
-                [class.dimmed]="lastAnswerCorrect() !== null && q.correctIndex !== $index"
-                [disabled]="!isHumanTurn() || locked()"
-                (click)="onAnswer($index)">
-                <span class="choice-letter">{{ letter($index) }}</span>
-                <span class="answer-text">{{ choice }}</span>
-              </button>
-            }
-          </div>
-        } @else {
-          <p class="loading-q">Chargement de la question...</p>
-        }
-      </div>
-    </div>
-  }
-
-  @if (feedback(); as fb) {
-    <div class="feedback" [class]="'feedback ' + fb.kind" aria-live="polite">
-      <p>{{ fb.message }}</p>
-    </div>
-  }
-</section>
+<section class="final-panel">
+  <header class="final-header">
+    <p class="eyebrow">La finale</p>
+    <h2 class="title">Le face-?-face</h2>
+    <p class="subtitle">Deux joueurs, deux chronos, une cagnotte à débloquer ensemble.</p>
+  </header>
+
+  @if (phase() === 'ROUND3_COINFLIP') {
+    <div class="coin-phase">
+      <p class="coin-intro">Pile ou face pour la cagnotte !</p>
+
+      <div class="coin-scene">
+        <div class="coin" [class.flipping]="coinFlipping()" [class.show-face]="coinSide() === 'FACE'" [class.show-pile]="coinSide() === 'PILE'">
+          <div class="coin-face coin-face-front">
+            <div class="coin-ganesh" aria-hidden="true">
+              <svg viewBox="0 0 80 80" class="coin-ganesh-svg">
+                <circle cx="40" cy="40" r="28" fill="#FDE8B2" />
+                <ellipse cx="18" cy="40" rx="10" ry="14" fill="#F4A623" />
+                <ellipse cx="18" cy="40" rx="6" ry="9" fill="#FDE8B2" />
+                <ellipse cx="62" cy="40" rx="10" ry="14" fill="#F4A623" />
+                <ellipse cx="62" cy="40" rx="6" ry="9" fill="#FDE8B2" />
+                <circle cx="40" cy="40" r="22" fill="#F9D27A" />
+                <path d="M30 24 L36 14 L40 20 L44 14 L50 24 Z" fill="#D97706" />
+                <circle cx="40" cy="16" r="3" fill="#F6C453" />
+                <path d="M40 30 L37 36 L43 36 Z" fill="#F6C453" />
+                <circle cx="34" cy="40" r="2.8" fill="#2B2A28" />
+                <circle cx="46" cy="40" r="2.8" fill="#2B2A28" />
+                <circle cx="35" cy="39" r="1" fill="#fff" />
+                <circle cx="47" cy="39" r="1" fill="#fff" />
+                <path d="M40 43 C38 48 35 52 36 56 C37 60 43 61 45 58 C47 55 46 52 44 51" fill="none" stroke="#D97706" stroke-width="2.5" stroke-linecap="round" />
+                <path d="M35 50 Q40 54 45 50" fill="none" stroke="#5A3A2A" stroke-width="1.5" stroke-linecap="round" />
+              </svg>
+            </div>
+            <span class="coin-label">FACE</span>
+            <span class="coin-sub">Ganesh</span>
+          </div>
+          <div class="coin-face coin-face-back">
+            <span class="coin-pile-text">PILE</span>
+            <span class="coin-sub">Pile</span>
+          </div>
+        </div>
+      </div>
+
+      @if (coinSide(); as side) {
+        <p class="coin-result" aria-live="polite">{{ coinResultText() }}</p>
+        <div class="ladder-preview">
+          @for (tier of ladder(); track $index) {
+            <span class="ladder-chip">{{ tier.toLocaleString('fr-FR') }} ?</span>
+          }
+        </div>
+      }
+
+      <div class="coin-actions">
+        @if (!coinSide()) {
+          <button type="button" class="primary-btn" (click)="onFlip()" [disabled]="coinFlipping()">
+            {{ coinFlipping() ? 'La pièce tourne...' : 'Lancer la pièce' }}
+          </button>
+        } @else {
+          <button type="button" class="primary-btn" (click)="onStart()">
+            Lancer la finale
+          </button>
+        }
+      </div>
+    </div>
+  }
+
+  @if (phase() === 'ROUND3_PLAY') {
+    <div class="play-phase">
+      <div class="score-strip">
+        <span class="score-pill">Bonnes réponses : <strong>{{ sharedCorrect() }} / {{ targetCorrect() }}</strong></span>
+        <span class="score-pill muted">Chaque joueur doit contribuer au moins {{ minContribution() }} bonnes réponses.</span>
+      </div>
+
+      <div class="final-arena">
+        <div class="finalist-side left" [class.active]="leftFinalist() && isActive(leftFinalist()!.id)">
+          @if (leftFinalist(); as p) {
+            <div class="finalist-head">
+              <app-ganesh-avatar [mood]="isActive(p.id) ? 'thinking' : 'idle'" [color]="p.avatarColor" [label]="p.name" [size]="84" />
+              <div class="finalist-meta">
+                <p class="side-label">Ordinateur</p>
+                <p class="finalist-name">{{ p.name }}</p>
+                <p class="finalist-contrib">Contribution : {{ contribution(p) }} bonne(s)</p>
+              </div>
+            </div>
+            <div class="finalist-timer-wrap">
+              <app-timer-bar [value]="timerFor(p.id)" [max]="60" [label]="isActive(p.id) ? 'Chrono en cours' : 'Chrono en pause'" [active]="isActive(p.id)" />
+            </div>
+          }
+        </div>
+
+        <div class="pyramid" aria-label="Pyramide des paliers">
+          <p class="pyramid-title">Paliers</p>
+          <div class="pyramid-stack">
+            @for (tier of pyramidTiers(); track tier.index) {
+              <div class="pyramid-tier"
+                   [class.reached]="tierReached(tier.index)"
+                   [class.current]="currentTierIndex() === tier.index"
+                   [style.width.%]="55 + (tier.index * 15)">
+                <span class="pyramid-value">{{ tier.value.toLocaleString('fr-FR') }} ?</span>
+              </div>
+            }
+          </div>
+          <p class="pyramid-foot">{{ sharedCorrect() }} / {{ targetCorrect() }} bonnes réponses</p>
+        </div>
+
+        <div class="finalist-side right" [class.active]="rightFinalist() && isActive(rightFinalist()!.id)">
+          @if (rightFinalist(); as p) {
+            <div class="finalist-head">
+              <app-ganesh-avatar [mood]="isActive(p.id) ? 'thinking' : 'idle'" [color]="p.avatarColor" [label]="p.name" [size]="84" />
+              <div class="finalist-meta">
+                <p class="side-label you">Vous</p>
+                <p class="finalist-name">{{ p.name }}</p>
+                <p class="finalist-contrib">Contribution : {{ contribution(p) }} bonne(s)</p>
+              </div>
+            </div>
+            <div class="finalist-timer-wrap">
+              <app-timer-bar [value]="timerFor(p.id)" [max]="60" [label]="isActive(p.id) ? 'Chrono en cours' : 'Chrono en pause'" [active]="isActive(p.id)" />
+            </div>
+          }
+        </div>
+      </div>
+
+      <div class="question-card" [class.state-pending]="locked() && lastAnswerCorrect() === null" [class.state-wrong]="lastAnswerCorrect() === false" [class.state-correct]="lastAnswerCorrect() === true">
+        @if (question(); as q) {
+          <div class="question-top">
+            <p class="category">{{ q.category }}</p>
+            <p class="turn-indicator" aria-live="polite">
+              @if (isHumanTurn()) {
+                <span class="turn-you">À vous de répondre !</span>
+              } @else {
+                <span>Au tour de l'adversaire...</span>
+              }
+            </p>
+          </div>
+          <h3 class="prompt">{{ q.prompt }}</h3>
+          <div class="answers">
+            @for (choice of q.choices; track $index) {
+              <button
+                type="button"
+                class="answer-btn"
+                [class.correct]="lastAnswerCorrect() !== null && q.correctIndex === $index"
+                [class.dimmed]="lastAnswerCorrect() !== null && q.correctIndex !== $index"
+                [disabled]="!isHumanTurn() || locked()"
+                (click)="onAnswer($index)">
+                <span class="choice-letter">{{ letter($index) }}</span>
+                <span class="answer-text">{{ choice }}</span>
+              </button>
+            }
+          </div>
+        } @else {
+          <p class="loading-q">Chargement de la question...</p>
+        }
+      </div>
+    </div>
+  }
+
+  @if (feedback(); as fb) {
+    <div class="feedback" [class]="'feedback ' + fb.kind" aria-live="polite">
+      <p>{{ fb.message }}</p>
+    </div>
+  }
+</section>

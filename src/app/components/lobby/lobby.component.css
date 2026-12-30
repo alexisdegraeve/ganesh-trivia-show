@@ -7,10 +7,10 @@
   position: relative;
   overflow: hidden;
   background:
-    radial-gradient(ellipse 1000px 600px at 50% -10%, rgba(120, 190, 255, 0.45), transparent 65%),
-    radial-gradient(ellipse 700px 400px at 15% 15%, rgba(255, 255, 255, 0.18), transparent 70%),
-    radial-gradient(ellipse 600px 350px at 85% 75%, rgba(40, 120, 220, 0.25), transparent 70%),
-    linear-gradient(180deg, #123d86 0%, #1a56b3 40%, #0e2f6a 100%);
+    radial-gradient(ellipse 900px 500px at 50% 0%, rgba(255,255,255,0.7), transparent 65%),
+    radial-gradient(ellipse 700px 400px at 20% 15%, rgba(200, 170, 255, 0.35), transparent 70%),
+    radial-gradient(ellipse 600px 350px at 80% 70%, rgba(140, 100, 220, 0.18), transparent 70%),
+    linear-gradient(180deg, #6a3fc2 0%, #b79af0 35%, #efe8ff 70%, #ffffff 100%);
 }
 .decor {
   position: absolute;
@@ -21,13 +21,13 @@
 .decor-a {
   width: 320px; height: 320px;
   top: -80px; right: -40px;
-  background: radial-gradient(circle at 30% 30%, rgba(210, 235, 255, 0.85), rgba(80, 150, 255, 0.2));
+  background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.85), rgba(170, 130, 240, 0.25));
   filter: blur(1px);
 }
 .decor-b {
   width: 220px; height: 220px;
   bottom: 30px; left: -40px;
-  background: radial-gradient(circle at 30% 30%, rgba(200, 230, 255, 0.8), rgba(31,164,169,0.18));
+  background: radial-gradient(circle at 30% 30%, rgba(240, 230, 255, 0.9), rgba(120, 80, 200, 0.18));
   filter: blur(1px);
 }
 .hero-card {
@@ -46,32 +46,65 @@
   font-weight: 800;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: #1a5fb8;
-  background: #eaf3ff;
+  color: #5a35b0;
+  background: #f0eaff;
   padding: 6px 12px;
   border-radius: 999px;
   margin-bottom: 18px;
 }
-.title-row {
+.hero-brand {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 22px;
+  text-align: center;
+  gap: 8px;
   margin-bottom: 28px;
 }
-.mascot { flex-shrink: 0; }
-.title {
+.mascot { flex-shrink: 0; margin-bottom: 4px; }
+.logo-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 0.95;
+}
+.logo-number {
+  font-family: 'Baloo 2', 'Nunito', sans-serif;
+  font-size: clamp(4.5rem, 12vw, 7.5rem);
+  font-weight: 800;
+  color: #6a35c9;
+  letter-spacing: -0.02em;
+  text-shadow: 0 4px 0 rgba(106, 53, 201, 0.15), 0 10px 24px rgba(106, 53, 201, 0.2);
+  line-height: 0.9;
+}
+.logo-word {
   font-family: 'Baloo 2', 'Nunito', sans-serif;
   font-size: clamp(2rem, 5vw, 3.4rem);
-  line-height: 1.05;
   font-weight: 800;
-  color: var(--ink);
-  margin-bottom: 10px;
+  color: #3b2a5a;
+  margin-top: 6px;
 }
-.title-accent { color: var(--saffron-deep); }
+.logo-sub {
+  margin-top: 8px;
+  font-family: 'Baloo 2', 'Nunito', sans-serif;
+  font-weight: 800;
+  color: #3b2a5a;
+  line-height: 1.1;
+}
+.logo-de {
+  font-size: clamp(1rem, 2.5vw, 1.4rem);
+  font-weight: 700;
+  color: #6b5a86;
+  margin-right: 4px;
+}
+.logo-ganesh {
+  font-size: clamp(1.8rem, 4.5vw, 3rem);
+  color: #d97706;
+}
 .tagline {
   font-size: 1.1rem;
-  color: var(--muted);
+  color: #5a4a72;
   font-weight: 700;
+  margin-top: 10px;
 }
 .rules {
   display: grid;
@@ -148,7 +181,6 @@
 }
 @media (max-width: 680px) {
   .hero-card { padding: 26px 20px; }
-  .title-row { flex-direction: column; align-items: flex-start; gap: 10px; }
   .form-row { flex-direction: column; }
   .play-btn { width: 100%; }
 }
