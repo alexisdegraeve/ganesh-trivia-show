@@ -41,13 +41,21 @@
         </div>
       </div>
 
-      @if (coinSide(); as side) {
-        <p class="coin-result" aria-live="polite">{{ coinResultText() }}</p>
-        <div class="ladder-preview">
-          @for (tier of ladder(); track $index) {
-            <span class="ladder-chip">{{ tier.toLocaleString('fr-FR') }} ?</span>
-          }
-        </div>
+      @if (coinSide(); as side) {
+        <div class="coin-burst" aria-hidden="true">
+          <span class="burst-ray r1"></span>
+          <span class="burst-ray r2"></span>
+          <span class="burst-ray r3"></span>
+          <span class="burst-ray r4"></span>
+          <span class="burst-ray r5"></span>
+          <span class="burst-ray r6"></span>
+        </div>
+        <p class="coin-result" aria-live="polite">{{ coinResultText() }}</p>
+        <div class="ladder-preview">
+          @for (tier of ladder(); track $index) {
+            <span class="ladder-chip">{{ tier.toLocaleString('fr-FR') }} €</span>
+          }
+        </div>
       }
 
       <div class="coin-actions">
@@ -88,15 +96,29 @@
           }
         </div>
 
-        <div class="pyramid" aria-label="Pyramide des paliers">
-          <p class="pyramid-title">Paliers</p>
+        <div class="pyramid" aria-label="Pyramide des paliers">
+          <div class="mosaic-backdrop" aria-hidden="true">
+            <svg viewBox="0 0 120 160" preserveAspectRatio="none" class="mosaic-svg" focusable="false">
+              <defs>
+                <pattern id="mosaicTiles" width="12" height="12" patternUnits="userSpaceOnUse">
+                  <rect width="12" height="12" fill="#1a5fd6" opacity="0.18"/>
+                  <rect x="1" y="1" width="4" height="4" fill="#7fc0ff" opacity="0.35"/>
+                  <rect x="7" y="1" width="4" height="4" fill="#2b7bff" opacity="0.25"/>
+                  <rect x="1" y="7" width="4" height="4" fill="#2b7bff" opacity="0.25"/>
+                  <rect x="7" y="7" width="4" height="4" fill="#d7ecff" opacity="0.25"/>
+                </pattern>
+              </defs>
+              <rect x="0" y="0" width="120" height="160" fill="url(#mosaicTiles)" rx="8"/>
+            </svg>
+          </div>
+          <p class="pyramid-title">Paliers</p>
           <div class="pyramid-stack">
             @for (tier of pyramidTiers(); track tier.index) {
               <div class="pyramid-tier"
                    [class.reached]="tierReached(tier.index)"
                    [class.current]="currentTierIndex() === tier.index"
                    [style.width.%]="55 + (tier.index * 15)">
-                <span class="pyramid-value">{{ tier.value.toLocaleString('fr-FR') }} ?</span>
+                <span class="pyramid-value">{{ tier.value.toLocaleString('fr-FR') }} €</span>
               </div>
             }
           </div>
@@ -122,15 +144,23 @@
 
       <div class="question-card" [class.state-pending]="locked() && lastAnswerCorrect() === null" [class.state-wrong]="lastAnswerCorrect() === false" [class.state-correct]="lastAnswerCorrect() === true">
         @if (question(); as q) {
-          <div class="question-top">
-            <p class="category">{{ q.category }}</p>
-            <p class="turn-indicator" aria-live="polite">
-              @if (isHumanTurn()) {
-                <span class="turn-you">À vous de répondre !</span>
-              } @else {
-                <span>Au tour de l'adversaire...</span>
-              }
-            </p>
+          <div class="question-top">
+            <p class="category">{{ q.category }}</p>
+            <div class="turn-indicator-wrap">
+              <p class="turn-indicator" aria-live="polite">
+                @if (isHumanTurn()) {
+                  <span class="turn-you">À vous de répondre !</span>
+                } @else {
+                  <span>Au tour de l'adversaire...</span>
+                }
+              </p>
+              @if (lastAnswerCorrect() === false) {
+                <span class="recovery-badge" aria-label="Récupération : continuez jusqu'à une bonne réponse">
+                  <span class="recovery-dot" aria-hidden="true"></span>
+                  RECOVERY LOCK — continuez !
+                </span>
+              }
+            </div>
           </div>
           <h3 class="prompt">{{ q.prompt }}</h3>
           <div class="answers">

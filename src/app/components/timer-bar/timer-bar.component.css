@@ -34,8 +34,15 @@
   border-radius: 999px;
   transition: width 0.3s linear, background-color 0.2s ease;
 }
-.timer.danger .timer-value { color: var(--orange); }
+.timer.danger .timer-value { color: #ffcc66; }
 .timer.danger .fill { background: linear-gradient(90deg, #f59e0b, #f4a623); }
-.timer.critical .timer-value { color: var(--coral); }
+.timer.critical .timer-value { color: #ff9a8f; }
 .timer.critical .fill { background: linear-gradient(90deg, #e85d4a, #f07167); }
-.timer.active .track { box-shadow: 0 0 0 2px rgba(31,164,169,0.15); }
+.timer.active .track { box-shadow: 0 0 0 2px rgba(120, 200, 255, 0.2); }
+.timer.danger.active .timer-value {
+  animation: timerPulse 1s ease-in-out infinite;
+}
+@keyframes timerPulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.06); opacity: 0.82; }
+}

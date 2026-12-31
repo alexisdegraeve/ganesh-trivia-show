@@ -40,9 +40,10 @@
         {{ statusLabel() }}
       </span>
     </div>
-    <p class="pot">{{ player().pot.toLocaleString('fr-FR') }} ?</p>
+    <p class="pot">{{ player().pot.toLocaleString('fr-FR') }} €</p>
     @if (showContribution()) {
       <p class="contrib">Finale : {{ player().finalCorrectAnswers }} bonne(s)</p>
     }
   </div>
+  <div class="podium-trim" [class]="'podium-trim ' + statusClass()" aria-hidden="true"></div>
 </article>

@@ -63,6 +63,18 @@ export class GameComponent implements OnInit {
     return l.length ? l[l.length - 1] : 0;
   });
 
+  readonly targetTier = computed(() => {
+    const l = this.engine.ladder();
+    if (l.length) return l[l.length - 1];
+    // Before coin flip, show the possible max
+    return this.engine.coinSide() === 'PILE' ? 10000 : 30000;
+  });
+
+  readonly jackpotLabel = computed(() => {
+    const tier = this.targetTier();
+    return `${tier.toLocaleString('fr-FR')} €`;
+  });
+
   ngOnInit(): void {
     const name = this.route.snapshot.queryParamMap.get('name') || 'Vous';
     // Start only if not already in a game (or always start fresh on navigation)

@@ -1,50 +1,32 @@
-<main class="game-page">
-    <div class="decor-lily lily-a" aria-hidden="true">
-        <svg viewBox="0 0 120 60" class="lily-svg" focusable="false">
-      <defs>
-        <linearGradient id="petalBgG" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0%" stop-color="#d8f5a2"/>
-          <stop offset="100%" stop-color="#7fbf5a"/>
-        </linearGradient>
-      </defs>
-      <ellipse cx="60" cy="36" rx="46" ry="14" fill="#5fa35a" opacity="0.35" />
-      <g class="petals">
-        <ellipse cx="60" cy="20" rx="10" ry="20" fill="url(#petalBgG)" />
-        <ellipse cx="42" cy="26" rx="10" ry="18" fill="url(#petalBgG)" transform="rotate(-35 42 26)" />
-        <ellipse cx="78" cy="26" rx="10" ry="18" fill="url(#petalBgG)" transform="rotate(35 78 26)" />
-        <ellipse cx="30" cy="36" rx="10" ry="16" fill="url(#petalBgG)" transform="rotate(-70 30 36)" />
-        <ellipse cx="90" cy="36" rx="10" ry="16" fill="url(#petalBgG)" transform="rotate(70 90 36)" />
-        <ellipse cx="46" cy="40" rx="9" ry="16" fill="url(#petalBgG)" transform="rotate(-20 46 40)" />
-        <ellipse cx="74" cy="40" rx="9" ry="16" fill="url(#petalBgG)" transform="rotate(20 74 40)" />
-      </g>
-      <circle cx="60" cy="32" r="7" fill="#f6d56a" stroke="#e2b84f" stroke-width="1" />
-      <circle cx="58" cy="30" r="2" fill="rgba(255,255,255,0.7)" />
-    </svg>
+﻿<main class="game-page">
+    <div class="stage-rays" aria-hidden="true">
+      <svg viewBox="0 0 1200 420" preserveAspectRatio="xMidYMin slice" class="stage-rays-svg" focusable="false">
+        <defs>
+          <radialGradient id="rayGlow" cx="50%" cy="15%" r="60%">
+            <stop offset="0%" stop-color="#fff6d6" stop-opacity="0.95"/>
+            <stop offset="35%" stop-color="#9fd0ff" stop-opacity="0.35"/>
+            <stop offset="100%" stop-color="#9fd0ff" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="rayBeam" x1="0" x2="0" y1="0" y2="1">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+            <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <rect x="0" y="0" width="1200" height="420" fill="url(#rayGlow)"/>
+        <g fill="url(#rayBeam)">
+          <polygon points="600,20 560,420 640,420" />
+          <polygon points="600,20 430,420 510,420" opacity="0.7"/>
+          <polygon points="600,20 690,420 770,420" opacity="0.7"/>
+          <polygon points="600,20 280,420 360,420" opacity="0.45"/>
+          <polygon points="600,20 840,420 920,420" opacity="0.45"/>
+          <polygon points="600,20 120,420 200,420" opacity="0.28"/>
+          <polygon points="600,20 1000,420 1080,420" opacity="0.28"/>
+        </g>
+        <ellipse cx="600" cy="30" rx="260" ry="70" fill="#fff9df" opacity="0.35"/>
+      </svg>
     </div>
-    <div class="decor-lily lily-b" aria-hidden="true">
-        <svg viewBox="0 0 120 60" class="lily-svg" focusable="false">
-      <defs>
-        <linearGradient id="petalBgG" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0%" stop-color="#d8f5a2"/>
-          <stop offset="100%" stop-color="#7fbf5a"/>
-        </linearGradient>
-      </defs>
-      <ellipse cx="60" cy="36" rx="46" ry="14" fill="#5fa35a" opacity="0.35" />
-      <g class="petals">
-        <ellipse cx="60" cy="20" rx="10" ry="20" fill="url(#petalBgG)" />
-        <ellipse cx="42" cy="26" rx="10" ry="18" fill="url(#petalBgG)" transform="rotate(-35 42 26)" />
-        <ellipse cx="78" cy="26" rx="10" ry="18" fill="url(#petalBgG)" transform="rotate(35 78 26)" />
-        <ellipse cx="30" cy="36" rx="10" ry="16" fill="url(#petalBgG)" transform="rotate(-70 30 36)" />
-        <ellipse cx="90" cy="36" rx="10" ry="16" fill="url(#petalBgG)" transform="rotate(70 90 36)" />
-        <ellipse cx="46" cy="40" rx="9" ry="16" fill="url(#petalBgG)" transform="rotate(-20 46 40)" />
-        <ellipse cx="74" cy="40" rx="9" ry="16" fill="url(#petalBgG)" transform="rotate(20 74 40)" />
-      </g>
-      <circle cx="60" cy="32" r="7" fill="#f6d56a" stroke="#e2b84f" stroke-width="1" />
-      <circle cx="58" cy="30" r="2" fill="rgba(255,255,255,0.7)" />
-    </svg>
-    </div>
-      <header class="topbar">
-    <div class="brand brand-logo" (click)="goHome()" (keydown.enter)="goHome()" (keydown.space)="goHome()" tabindex="0" role="button" aria-label="Retour à l'accueil">
+      <header class="topbar" aria-label="Plateau de jeu">
+    <div class="brand brand-logo" (click)="goHome()" (keydown.enter)="goHome()" (keydown.space)="goHome()" tabindex="0" role="button" aria-label="Retour Ã  l'accueil">
       <div class="brand-lockup">
         <div class="brand-avatar">
           <app-ganesh-avatar mood="celebrating" color="saffron" label="Ganesh" [size]="56" />
@@ -59,7 +41,18 @@
       </div>
     </div>
 
+    <div class="topbar-center" aria-hidden="true">
+      <div class="led-wall-title">
+        <span class="led-wall-kicker">Plateau TV</span>
+        <span class="led-wall-round">{{ phaseLabel() }}</span>
+      </div>
+    </div>
+
     <div class="topbar-right">
+      <div class="jackpot-pill" aria-label="Cagnotte cible">
+        <span class="jackpot-label">Cagnotte</span>
+        <span class="jackpot-value">{{ jackpotLabel() }}</span>
+      </div>
       <span class="phase-badge">{{ phaseLabel() }}</span>
     </div>
   </header>
@@ -91,15 +84,15 @@
                 <p class="game-over-eyebrow">Fin de partie</p>
                 @if (humanWon()) {
                 <h2 class="game-over-title">Victoire !</h2>
-                <p class="game-over-text">Ganesh sourit à votre sagesse ! Vous avez remporté la finale.</p>
+                <p class="game-over-text">Ganesh sourit Ã  votre sagesse ! Vous avez remportÃ© la finale.</p>
                 } @else {
                 <h2 class="game-over-title">Belle partie !</h2>
                 <p class="game-over-text">
-                    @if (engine.loserReason()) { {{ engine.loserReason() }} } @else { Temps écoulé… La sagesse reviendra ! } @if (winner(); as w) {
+                    @if (engine.loserReason()) { {{ engine.loserReason() }} } @else { Temps Ã©coulÃ©â€¦ La sagesse reviendra ! } @if (winner(); as w) {
                     <span> {{ w.name }} remporte cette partie.</span> }
                 </p>
                 } @if (topTier() > 0 && engine.sharedCorrect() >= engine.targetCorrect()) {
-                <p class="prize">Palier atteint : <strong>{{ topTier().toLocaleString('fr-FR') }} €</strong></p>
+                <p class="prize">Palier atteint : <strong>{{ topTier().toLocaleString('fr-FR') }} â‚¬</strong></p>
                 }
 
                 <div class="game-over-actions">
@@ -112,6 +105,6 @@
     </section>
 
     <footer class="game-footer">
-        <p>Hommage non officiel au format TV — aucune affiliation à TF1.</p>
+        <p>Hommage non officiel au format TV â€” aucune affiliation Ã  TF1.</p>
     </footer>
 </main>
