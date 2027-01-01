@@ -1,3 +1,22 @@
 .app-shell {
   min-height: 100dvh;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.bg-flower {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.bg-flower-svg {
+  width: min(78vmin, 760px);
+  height: min(78vmin, 760px);
+  opacity: 0.55;
+  filter: saturate(0.9);
 }
