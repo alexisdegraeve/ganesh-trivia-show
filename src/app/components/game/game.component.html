@@ -1,6 +1,6 @@
 ﻿<main class="game-page">
       <header class="topbar" aria-label="Plateau de jeu">
-    <div class="brand brand-logo" (click)="goHome()" (keydown.enter)="goHome()" (keydown.space)="goHome()" tabindex="0" role="button" aria-label="Retour Ã  l'accueil">
+    <div class="brand brand-logo" (click)="goHome()" (keydown.enter)="goHome()" (keydown.space)="goHome()" tabindex="0" role="button" aria-label="Retour à l'accueil">
       <div class="brand-lockup">
         <div class="brand-avatar">
           <app-ganesh-avatar mood="celebrating" color="saffron" label="Ganesh" [size]="56" />
@@ -58,11 +58,11 @@
                 <p class="game-over-eyebrow">Fin de partie</p>
                 @if (humanWon()) {
                 <h2 class="game-over-title">Victoire !</h2>
-                <p class="game-over-text">Ganesh sourit Ã  votre sagesse ! Vous avez remportÃ© la finale.</p>
+                <p class="game-over-text">Ganesh sourit à votre sagesse ! Vous avez remporté la finale.</p>
                 } @else {
                 <h2 class="game-over-title">Belle partie !</h2>
                 <p class="game-over-text">
-                    @if (engine.loserReason()) { {{ engine.loserReason() }} } @else { Temps Ã©coulÃ©â€¦ La sagesse reviendra ! } @if (winner(); as w) {
+                    @if (engine.loserReason()) { {{ engine.loserReason() }} } @else { Temps écoulé… La sagesse reviendra ! } @if (winner(); as w) {
                     <span> {{ w.name }} remporte cette partie.</span> }
                 </p>
                 } @if (topTier() > 0 && engine.sharedCorrect() >= engine.targetCorrect()) {
@@ -79,6 +79,6 @@
     </section>
 
     <footer class="game-footer">
-        <p>Hommage non officiel au format TV â€” aucune affiliation Ã  TF1.</p>
+        <p>Hommage non officiel au format TV — aucune affiliation à TF1.</p>
     </footer>
 </main>
