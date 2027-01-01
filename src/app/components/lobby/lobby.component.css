@@ -5,18 +5,17 @@
     justify-content: center;
     padding: 32px 20px;
     position: relative;
+    z-index: 1;
     overflow: hidden;
     background: transparent;
 }
 
-
-
 .hero-card {
     position: relative;
     width: min(760px, 100%);
-    background: rgba(255, 255, 255, 0.82);
+    background: rgba(255, 255, 255, 0.32);
     backdrop-filter: blur(8px);
-    border: 1px solid rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.25);
     border-radius: 28px;
     padding: 36px 32px;
     box-shadow: 0 24px 70px rgba(14, 50, 120, 0.18), 0 4px 16px rgba(14, 40, 90, 0.06);
@@ -122,8 +121,7 @@
     display: flex;
     align-items: flex-start;
     gap: 14px;
-    background: rgba(255, 255, 255, 0.72);
-    border: 1px solid #d7e6fb;
+    background: rgba(255, 255, 255, 0.22);
     border-radius: 14px;
     padding: 14px 16px;
     color: var(--ink);

@@ -44,14 +44,18 @@ body {
   margin: 0;
   font-family: 'Nunito', system-ui, -apple-system, sans-serif;
   color: var(--ink);
-  background:
-    radial-gradient(ellipse 900px 700px at 12% 18%, rgba(243, 166, 200, 0.55), transparent 60%),
-    radial-gradient(ellipse 800px 600px at 88% 22%, rgba(140, 185, 255, 0.55), transparent 58%),
-    radial-gradient(ellipse 900px 700px at 55% 85%, rgba(255, 186, 140, 0.50), transparent 62%),
-    radial-gradient(ellipse 700px 500px at 70% 55%, rgba(235, 170, 210, 0.25), transparent 60%),
-    linear-gradient(160deg, #fff6fa 0%, #fdeee8 28%, #f4eff8 55%, #eaf2ff 100%);
+  background: linear-gradient(120deg, #fa709a 0%, #ff9a7a 20%, #fee140 45%, #a8d8ff 75%, #fa709a 100%);
+  background-size: 300% 300%;
+  animation: bg-shift 18s ease-in-out infinite;
   min-height: 100dvh;
   line-height: 1.4;
+}
+
+@keyframes bg-shift {
+  0% { background-position: 0% 50%; }
+  35% { background-position: 100% 50%; }
+  65% { background-position: 50% 100%; }
+  100% { background-position: 0% 50%; }
 }
 
 h1, h2, h3, h4, p { margin: 0; }
